@@ -3,140 +3,126 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lancastrians, Yorkists &amp; Henry VII — Revision (9HI0/30)</title>
-<meta name="description" content="Revision site for Edexcel A-Level History Paper 3, Option 30: Lancastrians, Yorkists and Henry VII, 1399–1509. Cheat sheet, flashcards and quiz.">
+<title>Lancastrians, Yorkists &amp; Henry VII — Revision Hub (9HI0/30)</title>
+<meta name="description" content="In-depth revision hub for Edexcel A-Level History Paper 3, Option 30: Lancastrians, Yorkists and Henry VII, 1399–1509. Depth topics, themes and debates, exam skills, flashcards and quiz.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --parchment:#f3ead9;
-    --parchment-2:#efe4cf;
-    --paper:#fbf6ec;
-    --ink:#23190f;
-    --muted:#6f5f49;
-    --claret:#7a1f2b;
-    --claret-deep:#5e1620;
-    --claret-bright:#9c2a37;
-    --gold:#a9863f;
-    --gold-soft:#c9aa68;
-    --york:#fcfbf6;
-    --line:#d9cbac;
-    --shadow:rgba(45,28,12,.18);
-    --r:14px;
+    --parchment:#f3ead9;--parchment-2:#efe4cf;--paper:#fbf6ec;--ink:#23190f;--muted:#6f5f49;
+    --claret:#7a1f2b;--claret-deep:#5e1620;--claret-bright:#9c2a37;
+    --gold:#a9863f;--gold-soft:#c9aa68;--york:#fcfbf6;--line:#d9cbac;
+    --green:#2f7d4f;--shadow:rgba(45,28,12,.18);--r:14px;
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
   body{
-    margin:0;
-    font-family:'Archivo',sans-serif;
-    color:var(--ink);
+    margin:0;font-family:'Archivo',sans-serif;color:var(--ink);line-height:1.58;-webkit-font-smoothing:antialiased;
     background:
       radial-gradient(1200px 700px at 80% -10%, rgba(169,134,63,.14), transparent 60%),
       radial-gradient(900px 600px at -10% 110%, rgba(122,31,43,.10), transparent 55%),
       var(--parchment);
     background-attachment:fixed;
-    line-height:1.55;
-    -webkit-font-smoothing:antialiased;
   }
-  /* faint paper grain */
   body::before{
     content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
   }
-  .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 22px 90px;}
+  .wrap{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:0 22px 90px;}
 
-  /* ---------- Header ---------- */
-  header.masthead{
-    position:relative;z-index:1;
-    background:linear-gradient(160deg,var(--claret-deep),var(--claret) 60%,#6a1a25);
-    color:var(--york);
-    border-bottom:3px solid var(--gold);
-    box-shadow:0 6px 30px var(--shadow);
-    overflow:hidden;
-  }
-  header.masthead::after{
-    content:"";position:absolute;inset:0;opacity:.10;pointer-events:none;
-    background:radial-gradient(circle at 50% 120%, var(--gold-soft), transparent 55%);
-  }
-  .masthead-inner{max-width:980px;margin:0 auto;padding:30px 22px 26px;display:flex;align-items:center;gap:20px;}
+  header.masthead{position:relative;z-index:1;background:linear-gradient(160deg,var(--claret-deep),var(--claret) 60%,#6a1a25);color:var(--york);border-bottom:3px solid var(--gold);box-shadow:0 6px 30px var(--shadow);overflow:hidden;}
+  header.masthead::after{content:"";position:absolute;inset:0;opacity:.10;pointer-events:none;background:radial-gradient(circle at 50% 120%, var(--gold-soft), transparent 55%);}
+  .masthead-inner{max-width:1000px;margin:0 auto;padding:30px 22px 26px;display:flex;align-items:center;gap:20px;}
   .rose{flex:0 0 auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35));}
-  .titles h1{
-    font-family:'Fraunces',serif;font-optical-sizing:auto;
-    font-weight:600;font-size:clamp(1.7rem,4.6vw,2.85rem);
-    margin:0;letter-spacing:.3px;line-height:1.05;color:#fdf4e3;
-  }
-  .titles .sub{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft);margin-top:8px;font-weight:600;}
+  .titles h1{font-family:'Fraunces',serif;font-optical-sizing:auto;font-weight:600;font-size:clamp(1.6rem,4.4vw,2.7rem);margin:0;letter-spacing:.3px;line-height:1.05;color:#fdf4e3;}
+  .titles .sub{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);margin-top:8px;font-weight:600;}
   .titles .span{font-family:'Fraunces',serif;font-style:italic;color:#f0d9b4;opacity:.9;font-size:1rem;margin-top:2px;}
 
-  /* ---------- Nav ---------- */
-  nav.tabs{
-    position:sticky;top:0;z-index:30;
-    background:rgba(243,234,217,.86);backdrop-filter:blur(8px);
-    border-bottom:1px solid var(--line);
-  }
-  .tabs-inner{max-width:980px;margin:0 auto;padding:0 14px;display:flex;gap:4px;}
-  .tab{
-    appearance:none;border:0;background:transparent;cursor:pointer;
-    font-family:'Archivo',sans-serif;font-weight:600;font-size:.95rem;color:var(--muted);
-    padding:15px 16px;position:relative;letter-spacing:.02em;transition:color .2s;
-  }
+  nav.tabs{position:sticky;top:0;z-index:30;background:rgba(243,234,217,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+  .tabs-inner{max-width:1000px;margin:0 auto;padding:0 10px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;}
+  .tabs-inner::-webkit-scrollbar{display:none;}
+  .tab{appearance:none;border:0;background:transparent;cursor:pointer;font-family:'Archivo',sans-serif;font-weight:600;font-size:.9rem;color:var(--muted);padding:15px 14px;position:relative;letter-spacing:.01em;white-space:nowrap;transition:color .2s;}
   .tab:hover{color:var(--claret);}
   .tab[aria-selected="true"]{color:var(--claret);}
-  .tab[aria-selected="true"]::after{
-    content:"";position:absolute;left:14px;right:14px;bottom:0;height:3px;border-radius:3px 3px 0 0;
-    background:linear-gradient(90deg,var(--claret),var(--gold));
-  }
+  .tab[aria-selected="true"]::after{content:"";position:absolute;left:14px;right:14px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,var(--claret),var(--gold));}
 
   .panel{display:none;animation:rise .5s ease both;}
   .panel.active{display:block;}
   @keyframes rise{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:none;}}
 
-  /* ---------- Shared bits ---------- */
-  .eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700;}
-  h2.section{font-family:'Fraunces',serif;font-weight:600;font-size:1.7rem;margin:.2em 0 .5em;color:var(--claret-deep);letter-spacing:.2px;}
-  h3.sub{font-family:'Fraunces',serif;font-weight:600;font-size:1.18rem;margin:1.6em 0 .4em;color:var(--ink);}
+  .eyebrow{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700;}
+  h2.section{font-family:'Fraunces',serif;font-weight:600;font-size:1.7rem;margin:.5em 0 .4em;color:var(--claret-deep);letter-spacing:.2px;}
+  h3.sub{font-family:'Fraunces',serif;font-weight:600;font-size:1.18rem;margin:1.4em 0 .4em;color:var(--ink);}
+  h4.mini{font-family:'Archivo',sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--claret);margin:1.2em 0 .3em;}
+  p{margin:.55em 0;}
+  .lead{font-family:'Fraunces',serif;font-size:1.1rem;color:var(--muted);}
   .rule{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:30px 0;border:0;}
-  .divider{display:flex;align-items:center;gap:14px;margin:34px 0 8px;color:var(--gold);}
+  .divider{display:flex;align-items:center;gap:14px;margin:30px 0 6px;color:var(--gold);font-size:1.1rem;}
   .divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--line);}
 
-  /* ---------- Cheat sheet ---------- */
-  .bigidea{
-    background:linear-gradient(135deg,#fff8ea,#f6ead2);
-    border:1px solid var(--line);border-left:5px solid var(--claret);
-    border-radius:var(--r);padding:22px 24px;margin:26px 0;
-    box-shadow:0 8px 26px var(--shadow);position:relative;
-  }
+  .bigidea{background:linear-gradient(135deg,#fff8ea,#f6ead2);border:1px solid var(--line);border-left:5px solid var(--claret);border-radius:var(--r);padding:20px 24px;margin:24px 0;box-shadow:0 8px 26px var(--shadow);}
   .bigidea .eyebrow{margin-bottom:6px;display:block;}
-  .bigidea p{margin:.2em 0 0;font-family:'Fraunces',serif;font-size:1.18rem;line-height:1.5;}
-  .bigidea .dropcap::first-letter{
-    font-family:'Fraunces',serif;font-weight:700;float:left;font-size:3.1rem;line-height:.8;
-    padding:6px 10px 0 0;color:var(--claret);
-  }
+  .bigidea p{margin:.2em 0 0;font-family:'Fraunces',serif;font-size:1.12rem;line-height:1.5;}
+  .dropcap::first-letter{font-family:'Fraunces',serif;font-weight:700;float:left;font-size:3rem;line-height:.8;padding:6px 10px 0 0;color:var(--claret);}
+
   .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin:18px 0;box-shadow:0 4px 16px var(--shadow);}
-  table{width:100%;border-collapse:collapse;font-size:.93rem;margin:10px 0;}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;margin:10px 0;}
   caption{caption-side:top;text-align:left;font-family:'Fraunces',serif;font-weight:600;color:var(--claret-deep);font-size:1.05rem;padding-bottom:8px;}
-  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;}
-  thead th{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border-bottom:2px solid var(--gold-soft);}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;}
+  thead th{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border-bottom:2px solid var(--gold-soft);}
   tbody tr:hover{background:rgba(169,134,63,.07);}
   td.year{font-family:'Fraunces',serif;font-weight:700;color:var(--claret);white-space:nowrap;}
+
   .timeline{list-style:none;margin:8px 0;padding:0;}
-  .timeline li{position:relative;padding:0 0 18px 30px;border-left:2px solid var(--line);margin-left:6px;}
+  .timeline li{position:relative;padding:0 0 16px 28px;border-left:2px solid var(--line);margin-left:6px;}
   .timeline li:last-child{border-left-color:transparent;}
-  .timeline li::before{content:"";position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--claret);box-shadow:0 0 0 3px var(--parchment);}
+  .timeline li::before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--claret);box-shadow:0 0 0 3px var(--parchment);}
   .timeline .yr{font-family:'Fraunces',serif;font-weight:700;color:var(--claret-deep);margin-right:8px;}
   .timeline .sig{display:block;color:var(--muted);font-style:italic;font-family:'Fraunces',serif;margin-top:2px;}
   .phase{font-family:'Fraunces',serif;font-style:italic;color:var(--gold);font-size:.95rem;letter-spacing:.04em;}
-  ul.clean{margin:.3em 0;padding-left:1.2em;}
-  ul.clean li{margin:.35em 0;}
+
+  ul.clean{margin:.4em 0;padding-left:1.2em;}
+  ul.clean li{margin:.4em 0;}
+  ul.clean li b{color:var(--claret-deep);}
   .toolbar{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 4px;}
 
-  /* ---------- Buttons ---------- */
-  .btn{
-    appearance:none;cursor:pointer;font-family:'Archivo',sans-serif;font-weight:600;font-size:.9rem;
-    border-radius:999px;padding:11px 20px;border:1px solid var(--claret);color:var(--claret);background:var(--york);
-    transition:all .18s ease;letter-spacing:.01em;
-  }
+  /* accordions */
+  details.acc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);margin:16px 0;box-shadow:0 4px 16px var(--shadow);overflow:hidden;}
+  details.acc>summary{list-style:none;cursor:pointer;padding:18px 22px;display:flex;align-items:center;gap:14px;font-family:'Fraunces',serif;font-weight:600;font-size:1.2rem;color:var(--claret-deep);background:linear-gradient(135deg,#fff8ea,#f4e8d2);}
+  details.acc>summary::-webkit-details-marker{display:none;}
+  details.acc>summary .badge{font-family:'Archivo',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.06em;background:var(--claret);color:var(--york);padding:4px 10px;border-radius:999px;text-transform:uppercase;}
+  details.acc>summary .chev{margin-left:auto;transition:transform .25s;color:var(--gold);font-size:1.1rem;}
+  details.acc[open]>summary .chev{transform:rotate(90deg);}
+  details.acc .body{padding:6px 22px 22px;}
+  .yrtag{font-family:'Fraunces',serif;font-style:italic;color:var(--gold);font-weight:600;}
+
+  .angle{background:#f3efe2;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:11px;padding:13px 16px;margin:16px 0 4px;font-size:.92rem;}
+  .angle b{color:var(--claret-deep);}
+  .takeaway{background:linear-gradient(135deg,#fff8ea,#f6ead2);border:1px solid var(--line);border-left:5px solid var(--claret);border-radius:11px;padding:14px 18px;margin:16px 0;}
+  .takeaway .eyebrow{display:block;margin-bottom:4px;}
+  .takeaway p{margin:0;font-family:'Fraunces',serif;font-size:1.02rem;}
+
+  /* debate cards */
+  .debate{display:grid;gap:14px;}
+  .debate .d{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px 20px;box-shadow:0 4px 16px var(--shadow);}
+  .debate .d h4{font-family:'Fraunces',serif;font-weight:600;font-size:1.1rem;color:var(--claret-deep);margin:0 0 6px;}
+  .views{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;}
+  .view{border-radius:10px;padding:11px 14px;font-size:.9rem;}
+  .view.one{background:#fbeaec;border:1px solid #e6bcc2;}
+  .view.two{background:#eaf3ee;border:1px solid #bcd9c6;}
+  .view .lab{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;display:block;margin-bottom:3px;}
+  .view.one .lab{color:var(--claret-bright);}.view.two .lab{color:var(--green);}
+  .hist{font-style:italic;color:var(--muted);}
+
+  /* glossary */
+  dl.gloss{margin:8px 0;}
+  dl.gloss div{padding:11px 0;border-bottom:1px solid var(--line);}
+  dl.gloss dt{font-family:'Fraunces',serif;font-weight:600;color:var(--claret-deep);font-size:1.02rem;}
+  dl.gloss dd{margin:3px 0 0;color:var(--ink);font-size:.93rem;}
+
+  /* buttons */
+  .btn{appearance:none;cursor:pointer;font-family:'Archivo',sans-serif;font-weight:600;font-size:.9rem;border-radius:999px;padding:11px 20px;border:1px solid var(--claret);color:var(--claret);background:var(--york);transition:all .18s ease;}
   .btn:hover{background:var(--claret);color:var(--york);transform:translateY(-1px);box-shadow:0 6px 16px var(--shadow);}
   .btn.primary{background:linear-gradient(135deg,var(--claret),var(--claret-bright));color:var(--york);border-color:transparent;}
   .btn.primary:hover{filter:brightness(1.08);}
@@ -144,65 +130,45 @@
   .btn.ghost:hover{border-color:var(--gold);color:var(--claret);background:rgba(169,134,63,.08);}
   .btn:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none;}
 
-  /* ---------- Flashcards ---------- */
-  .fc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;margin-top:18px;}
+  /* flashcards */
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px;}
-  .chip{
-    appearance:none;border:1px solid var(--line);background:var(--york);cursor:pointer;
-    font-family:'Archivo',sans-serif;font-size:.8rem;font-weight:600;color:var(--muted);
-    padding:7px 14px;border-radius:999px;transition:all .16s;
-  }
+  .chip{appearance:none;border:1px solid var(--line);background:var(--york);cursor:pointer;font-family:'Archivo',sans-serif;font-size:.78rem;font-weight:600;color:var(--muted);padding:7px 13px;border-radius:999px;transition:all .16s;}
   .chip:hover{border-color:var(--gold);color:var(--claret);}
   .chip[aria-pressed="true"]{background:var(--claret);color:var(--york);border-color:var(--claret);}
   .fc-meta{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.85rem;margin:18px 2px 10px;}
   .progress{height:6px;border-radius:6px;background:var(--parchment-2);overflow:hidden;border:1px solid var(--line);margin:4px 0 2px;}
   .progress span{display:block;height:100%;background:linear-gradient(90deg,var(--claret),var(--gold));transition:width .3s;}
   .scene{perspective:1600px;margin:10px 0;}
-  .flashcard{
-    position:relative;width:100%;min-height:300px;cursor:pointer;
-    transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1);
-  }
+  .flashcard{position:relative;width:100%;min-height:320px;cursor:pointer;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
   .flashcard.flipped{transform:rotateY(180deg);}
-  .face{
-    position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
-    border-radius:18px;padding:34px;display:flex;flex-direction:column;justify-content:center;
-    border:1px solid var(--line);box-shadow:0 14px 36px var(--shadow);
-  }
-  .face .cat{position:absolute;top:18px;left:24px;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;}
-  .face .hint{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.55;}
-  .face.front{
-    background:linear-gradient(160deg,#fffaf0,#f4e8d2);color:var(--ink);
-  }
+  .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;padding:34px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--line);box-shadow:0 14px 36px var(--shadow);}
+  .face .cat{position:absolute;top:18px;left:24px;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;}
+  .face .hint{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;opacity:.55;}
+  .face.front{background:linear-gradient(160deg,#fffaf0,#f4e8d2);color:var(--ink);}
   .face.front .cat{color:var(--gold);}
-  .face.front .q{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3.6vw,2rem);font-weight:600;text-align:center;color:var(--claret-deep);}
-  .face.back{
-    background:linear-gradient(160deg,var(--claret),var(--claret-deep));color:#fbeede;transform:rotateY(180deg);
-  }
+  .face.front .q{font-family:'Fraunces',serif;font-size:clamp(1.3rem,3.4vw,1.9rem);font-weight:600;text-align:center;color:var(--claret-deep);}
+  .face.back{background:linear-gradient(160deg,var(--claret),var(--claret-deep));color:#fbeede;transform:rotateY(180deg);}
   .face.back .cat{color:var(--gold-soft);}
-  .face.back .a{font-size:1.06rem;line-height:1.55;text-align:left;}
+  .face.back .a{font-size:1.02rem;line-height:1.55;text-align:left;}
   .face.back .hint{color:#f0d9b4;}
   .fc-controls{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px 0 4px;}
   .knownbar{display:flex;gap:10px;justify-content:center;margin-top:6px;}
 
-  /* ---------- Quiz ---------- */
+  /* quiz */
   .quiz-intro{text-align:center;padding:8px 0 4px;}
   .q-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px 24px 18px;box-shadow:0 6px 20px var(--shadow);margin:16px 0;}
-  .q-num{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;}
-  .q-text{font-family:'Fraunces',serif;font-size:1.28rem;font-weight:600;margin:8px 0 18px;color:var(--ink);line-height:1.35;}
+  .q-num{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;}
+  .q-text{font-family:'Fraunces',serif;font-size:1.24rem;font-weight:600;margin:8px 0 16px;color:var(--ink);line-height:1.35;}
   .opts{display:grid;gap:10px;}
-  .opt{
-    display:flex;align-items:flex-start;gap:12px;text-align:left;width:100%;
-    border:1px solid var(--line);background:var(--york);border-radius:11px;padding:13px 16px;cursor:pointer;
-    font-family:'Archivo',sans-serif;font-size:.96rem;color:var(--ink);transition:all .15s;
-  }
+  .opt{display:flex;align-items:flex-start;gap:12px;text-align:left;width:100%;border:1px solid var(--line);background:var(--york);border-radius:11px;padding:13px 16px;cursor:pointer;font-family:'Archivo',sans-serif;font-size:.95rem;color:var(--ink);transition:all .15s;}
   .opt:hover:not(:disabled){border-color:var(--gold);background:rgba(169,134,63,.07);}
   .opt .key{flex:0 0 auto;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.8rem;background:var(--parchment-2);color:var(--muted);border:1px solid var(--line);}
-  .opt.correct{border-color:#2f7d4f;background:#eaf6ee;}
-  .opt.correct .key{background:#2f7d4f;color:#fff;border-color:#2f7d4f;}
+  .opt.correct{border-color:var(--green);background:#eaf6ee;}
+  .opt.correct .key{background:var(--green);color:#fff;border-color:var(--green);}
   .opt.wrong{border-color:var(--claret-bright);background:#fbeaec;}
   .opt.wrong .key{background:var(--claret-bright);color:#fff;border-color:var(--claret-bright);}
   .opt:disabled{cursor:default;}
-  .explain{margin-top:14px;padding:13px 16px;border-radius:11px;background:#fff8ea;border:1px solid var(--line);border-left:4px solid var(--gold);font-size:.93rem;color:var(--muted);display:none;}
+  .explain{margin-top:14px;padding:13px 16px;border-radius:11px;background:#fff8ea;border:1px solid var(--line);border-left:4px solid var(--gold);font-size:.92rem;color:var(--muted);display:none;}
   .explain.show{display:block;animation:rise .35s ease both;}
   .explain b{color:var(--claret-deep);}
   .q-foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px;}
@@ -210,31 +176,32 @@
   .result{text-align:center;padding:30px 10px;}
   .result .big{font-family:'Fraunces',serif;font-size:3.2rem;font-weight:700;color:var(--claret);line-height:1;}
   .result .verdict{font-family:'Fraunces',serif;font-style:italic;font-size:1.3rem;color:var(--ink);margin:10px 0 6px;}
-  .result .note{color:var(--muted);max-width:460px;margin:0 auto 22px;}
+  .result .note{color:var(--muted);max-width:470px;margin:0 auto 22px;}
+
+  .note-box{font-size:.85rem;color:var(--muted);background:rgba(169,134,63,.08);border:1px dashed var(--gold-soft);border-radius:11px;padding:12px 16px;margin:18px 0;}
 
   footer.foot{text-align:center;color:var(--muted);font-size:.8rem;margin-top:50px;padding-top:22px;border-top:1px solid var(--line);}
   footer.foot .rose-mini{margin-bottom:8px;}
   a{color:var(--claret);}
 
-  @media (max-width:560px){
+  @media (max-width:620px){
     .masthead-inner{gap:14px;padding:24px 18px 22px;}
     .rose svg{width:54px;height:54px;}
     .face{padding:26px 22px;}
-    .tab{padding:14px 11px;font-size:.86rem;}
-    th,td{padding:8px 8px;font-size:.85rem;}
+    th,td{padding:8px 8px;font-size:.84rem;}
+    .views{grid-template-columns:1fr;}
+    details.acc>summary{font-size:1.05rem;padding:15px 16px;}
+    details.acc .body{padding:4px 16px 18px;}
   }
 
-  /* ---------- Print (cheat sheet) ---------- */
   @media print{
-    nav.tabs,.toolbar,header.masthead::after,footer.foot{display:none !important;}
-    body{background:#fff;}
-    body::before{display:none;}
+    nav.tabs,.toolbar,header.masthead::after,footer.foot,.note-box{display:none !important;}
+    body,body::before{background:#fff;}
     .panel{display:none !important;}
-    #panel-cheat{display:block !important;}
-    .card,.bigidea{box-shadow:none;break-inside:avoid;}
+    #panel-overview{display:block !important;}
+    .card,.bigidea,.takeaway{box-shadow:none;break-inside:avoid;}
     header.masthead{background:#fff;color:#000;border-bottom:2px solid #000;box-shadow:none;}
     .titles h1{color:#000;}.titles .sub,.titles .span{color:#444;}
-    .rose svg{filter:none;}
     a{color:#000;text-decoration:none;}
     @page{margin:14mm;}
   }
@@ -242,24 +209,16 @@
 </head>
 <body>
 
-<!-- Tudor rose, reused -->
 <template id="rose-svg">
   <svg width="68" height="68" viewBox="0 0 100 100" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <g transform="translate(50,50)">
-      <!-- outer red petals (Lancaster) -->
       <g fill="#9c2a37" stroke="#5e1620" stroke-width="1.5">
-        <circle cx="0" cy="-34" r="17"/><circle cx="32" cy="-11" r="17"/>
-        <circle cx="20" cy="28" r="17"/><circle cx="-20" cy="28" r="17"/>
-        <circle cx="-32" cy="-11" r="17"/>
+        <circle cx="0" cy="-34" r="17"/><circle cx="32" cy="-11" r="17"/><circle cx="20" cy="28" r="17"/><circle cx="-20" cy="28" r="17"/><circle cx="-32" cy="-11" r="17"/>
       </g>
-      <!-- inner white petals (York) -->
       <g fill="#fcfbf6" stroke="#caa765" stroke-width="1.4">
-        <circle cx="0" cy="-19" r="11"/><circle cx="18" cy="-6" r="11"/>
-        <circle cx="11" cy="16" r="11"/><circle cx="-11" cy="16" r="11"/>
-        <circle cx="-18" cy="-6" r="11"/>
+        <circle cx="0" cy="-19" r="11"/><circle cx="18" cy="-6" r="11"/><circle cx="11" cy="16" r="11"/><circle cx="-11" cy="16" r="11"/><circle cx="-18" cy="-6" r="11"/>
       </g>
-      <circle cx="0" cy="0" r="9" fill="#a9863f" stroke="#5e1620" stroke-width="1.4"/>
-      <circle cx="0" cy="0" r="3.4" fill="#5e1620"/>
+      <circle cx="0" cy="0" r="9" fill="#a9863f" stroke="#5e1620" stroke-width="1.4"/><circle cx="0" cy="0" r="3.4" fill="#5e1620"/>
     </g>
   </svg>
 </template>
@@ -270,49 +229,53 @@
     <div class="titles">
       <h1>Lancastrians, Yorkists &amp; Henry VII</h1>
       <div class="sub">Edexcel A-Level History · Paper 3 · Option 30 (9HI0/30)</div>
-      <div class="span">1399 – 1509</div>
+      <div class="span">1399 – 1509 · Revision Hub</div>
     </div>
   </div>
 </header>
 
 <nav class="tabs" role="tablist" aria-label="Revision sections">
   <div class="tabs-inner">
-    <button class="tab" role="tab" aria-selected="true"  id="tab-cheat" data-panel="cheat">Cheat Sheet</button>
-    <button class="tab" role="tab" aria-selected="false" id="tab-cards" data-panel="cards">Flashcards</button>
-    <button class="tab" role="tab" aria-selected="false" id="tab-quiz"  data-panel="quiz">Quiz</button>
+    <button class="tab" role="tab" aria-selected="true"  data-panel="overview">Overview</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="depth">Depth Topics</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="themes">Themes &amp; Debates</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="skills">Exam Skills</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="cards">Flashcards</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="quiz">Quiz</button>
   </div>
 </nav>
 
 <div class="wrap">
 
-  <!-- ============ CHEAT SHEET ============ -->
-  <section class="panel active" id="panel-cheat" role="tabpanel" aria-labelledby="tab-cheat">
-
+  <!-- ================= OVERVIEW ================= -->
+  <section class="panel active" id="panel-overview" role="tabpanel">
     <div class="bigidea">
       <span class="eyebrow">The one idea to hang everything on</span>
-      <p class="dropcap">The entire 110 years is a single argument about one question: what makes a king legitimate, and what happens when the man wearing the crown cannot control the men who put him there? Every battle, marriage and execution is a variation on that theme.</p>
+      <p class="dropcap">The whole 110 years is a single argument about one question: what makes a king legitimate, and what happens when the man wearing the crown cannot control the men who put him there? Every battle, marriage and execution is a variation on that theme. Royal strength tracks two things almost perfectly across the period: control of the nobility, and control of money.</p>
     </div>
 
     <div class="toolbar">
-      <button class="btn primary" onclick="window.print()">⎙ Print / Save as PDF</button>
-      <button class="btn ghost" data-jump="cards">Revise with flashcards →</button>
+      <button class="btn primary" onclick="window.print()">⎙ Print / Save the overview as PDF</button>
+      <button class="btn ghost" data-jump="depth">Go deep on the topics →</button>
       <button class="btn ghost" data-jump="quiz">Test yourself →</button>
     </div>
+
+    <div class="note-box">How to use this hub: <b>Overview</b> for the map and the exam shape, <b>Depth Topics</b> for the detailed narrative and causation, <b>Themes &amp; Debates</b> for the breadth essay and the historians, <b>Exam Skills</b> for source and essay technique, then <b>Flashcards</b> and <b>Quiz</b> to test recall.</div>
 
     <div class="divider"><span>✦</span></div>
 
     <h2 class="section">How the exam works</h2>
     <div class="card">
-      <p style="margin-top:0">Paper 3 is <b>2 hours 15 minutes</b>, <b>60 marks</b>, three answers. Answer Section A, then one question each from B and C.</p>
+      <p style="margin-top:0">Paper 3 is <b>2 hours 15 minutes</b>, <b>60 marks</b>, three answers: Section A, then one from B and one from C.</p>
       <table>
-        <thead><tr><th>Section</th><th>What it is</th><th>Marks</th><th>Based on</th></tr></thead>
+        <thead><tr><th>Section</th><th>What it is</th><th>Marks</th><th>Based on</th><th>Skill tested</th></tr></thead>
         <tbody>
-          <tr><td><b>A</b></td><td>Compulsory <b>source</b> question: "Assess the value of the source for revealing [X]"</td><td class="year">20</td><td>Depth</td></tr>
-          <tr><td><b>B</b></td><td>One essay from a choice of two (a <b>narrower period</b> in detail)</td><td class="year">16</td><td>Depth</td></tr>
-          <tr><td><b>C</b></td><td>One essay from a choice of two (<b>across the whole 1399–1509 span</b>)</td><td class="year">24</td><td>Breadth</td></tr>
+          <tr><td><b>A</b></td><td>Compulsory <b>source</b> question: assess the value of the source for a stated enquiry</td><td class="year">20</td><td>Depth</td><td>Source evaluation</td></tr>
+          <tr><td><b>B</b></td><td>One essay from two (a <b>narrower period</b> in detail)</td><td class="year">16</td><td>Depth</td><td>Analysis &amp; judgement</td></tr>
+          <tr><td><b>C</b></td><td>One essay from two (<b>across the whole 1399–1509 span</b>)</td><td class="year">24</td><td>Breadth</td><td>Change over time</td></tr>
         </tbody>
       </table>
-      <p style="margin-bottom:0;color:var(--muted)"><em>Section C carries the most marks and is won by comparing across the century and reaching a judgement, not by narrating.</em></p>
+      <p style="margin-bottom:0;color:var(--muted)"><em>Section C carries the most marks and is won by comparing across the century and reaching a judgement, not by narrating. The breadth study is titled "The Divinity which doth hedge a King": changes in royal authority, 1399–1509.</em></p>
     </div>
 
     <h2 class="section">The cast</h2>
@@ -330,104 +293,281 @@
           <tr><td><b>Henry VII</b> (Tudor)</td><td class="year">1485–1509</td><td>Weak claim, ruthless grip. Founded the dynasty, died in his bed.</td></tr>
         </tbody>
       </table>
-      <h3 class="sub">The supporting players to know by name</h3>
+      <h4 class="mini">Supporting players to know by name</h4>
       <ul class="clean">
-        <li><b>Richard, Duke of York</b> — rival claimant whose ambition lit the fuse; killed at Wakefield, 1460.</li>
+        <li><b>Richard, Duke of York</b> — rival claimant with a strong hereditary claim; lit the fuse; killed at Wakefield, 1460.</li>
         <li><b>Margaret of Anjou</b> — Henry VI's queen and the real fighting force of the Lancastrian cause.</li>
-        <li><b>Earl of Warwick, "the Kingmaker"</b> — the noble so powerful he made and unmade kings until it killed him.</li>
+        <li><b>Earl of Warwick, "the Kingmaker"</b> — the noble so powerful he made and unmade kings; killed at Barnet, 1471.</li>
+        <li><b>Edmund Beaufort, Duke of Somerset</b> — Henry VI's chief favourite; York's great rival; killed at St Albans, 1455.</li>
+        <li><b>Empson and Dudley</b> — Henry VII's hated financial enforcers in the Council Learned in the Law.</li>
       </ul>
     </div>
 
-    <h2 class="section">Timeline &amp; significance</h2>
-
+    <h2 class="section">Master timeline</h2>
     <div class="card">
       <p class="phase">Phase 1 — The Lancastrian crisis (1399–1455)</p>
       <ul class="timeline">
-        <li><span class="yr">1399</span>Henry IV deposes Richard II.<span class="sig">The original sin: legitimacy becomes something you can seize, so it can always be seized again.</span></li>
-        <li><span class="yr">1415 / 1420</span>Agincourt, then the Treaty of Troyes names Henry V heir to France.<span class="sig">As good as it ever gets for the dynasty. The contrast with what follows is the whole point.</span></li>
-        <li><span class="yr">1422</span>Henry V dies; Henry VI succeeds aged nine months.<span class="sig">A long minority hands power to rival nobles, and the habit never fully reverses.</span></li>
-        <li><span class="yr">1450</span>Loss of Normandy; Jack Cade's Rebellion.<span class="sig">The regime's competence is now publicly bankrupt.</span></li>
-        <li><span class="yr">1453</span>Henry VI's mental breakdown; the Hundred Years' War is lost (Calais aside).<span class="sig">The trigger: an incapable king, a lost war, and a rival with a better claim.</span></li>
+        <li><span class="yr">1399</span>Henry IV deposes Richard II.<span class="sig">The original sin: legitimacy becomes seizable, so it can always be seized again.</span></li>
+        <li><span class="yr">1415 / 1420</span>Agincourt, then the Treaty of Troyes names Henry V heir to France.<span class="sig">As good as it ever gets for the dynasty.</span></li>
+        <li><span class="yr">1422</span>Henry V dies; Henry VI succeeds aged nine months.<span class="sig">A long minority hands power to rival nobles.</span></li>
+        <li><span class="yr">1450</span>Loss of Normandy; fall of Suffolk; Jack Cade's Rebellion.<span class="sig">The regime's competence collapses in public.</span></li>
+        <li><span class="yr">1453</span>Henry VI's mental breakdown; the Hundred Years' War is lost.<span class="sig">The trigger: an incapable king, a lost war, a rival with a claim.</span></li>
       </ul>
-    </div>
-
-    <div class="card">
       <p class="phase">Phase 2 — Wars of the Roses &amp; the Yorkist kings (1455–1485)</p>
       <ul class="timeline">
-        <li><span class="yr">1455</span>First Battle of St Albans.<span class="sig">Conventional start of the wars: a faction fight, not yet a fight for the crown.</span></li>
-        <li><span class="yr">1460–61</span>Act of Accord, then the Battle of Towton.<span class="sig">Towton was the bloodiest battle on English soil; Edward IV takes the throne. Now it is about who is king.</span></li>
-        <li><span class="yr">1471</span>Battles of Barnet &amp; Tewkesbury.<span class="sig">Warwick dead, Henry VI's heir dead, Henry VI murdered. A stable second reign proves the system works under a strong, solvent king.</span></li>
-        <li><span class="yr">1483</span>Edward IV dies; Richard III seizes the throne; the Princes vanish.<span class="sig">The Yorkist house destroys itself from within and reopens the legitimacy wound.</span></li>
-        <li><span class="yr">1485</span>Battle of Bosworth.<span class="sig">Henry Tudor kills Richard III. End of the Plantagenets, start of the Tudors, nothing yet secure.</span></li>
+        <li><span class="yr">1455</span>First Battle of St Albans.<span class="sig">A faction fight, not yet a fight for the crown.</span></li>
+        <li><span class="yr">1460–61</span>Act of Accord, then Towton.<span class="sig">Edward IV takes the throne after the bloodiest battle on English soil.</span></li>
+        <li><span class="yr">1471</span>Barnet &amp; Tewkesbury.<span class="sig">Warwick and the Lancastrian heir dead, Henry VI murdered. The Yorkist throne is secured.</span></li>
+        <li><span class="yr">1483</span>Edward IV dies; Richard III seizes the throne; the Princes vanish.<span class="sig">The Yorkist house destroys itself from within.</span></li>
+        <li><span class="yr">1485</span>Bosworth.<span class="sig">Henry Tudor kills Richard III. End of the Plantagenets.</span></li>
       </ul>
-    </div>
-
-    <div class="card">
       <p class="phase">Phase 3 — Henry VII secures the dynasty (1485–1509)</p>
       <ul class="timeline">
-        <li><span class="yr">1486</span>Marries Elizabeth of York.<span class="sig">Unites Lancaster and York (the Tudor rose); neutralises the rival claim by absorbing it.</span></li>
-        <li><span class="yr">1487</span>Battle of Stoke Field (pretender Lambert Simnel).<span class="sig">Often called the real last battle of the wars.</span></li>
-        <li><span class="yr">1490s–1499</span>Perkin Warbeck poses as the lost prince; executed 1499.<span class="sig">The reign is defined by paranoia and the patient removal of threats.</span></li>
-        <li><span class="yr">1489–1496</span>Diplomacy over war: Medina del Campo, Étaples, Magnus Intercursus.<span class="sig">Government by control and solvency, not glory.</span></li>
-        <li><span class="yr">1509</span>Henry VII dies; Henry VIII succeeds peacefully.<span class="sig">The first untroubled handover of the crown in living memory. The argument is finally settled.</span></li>
-      </ul>
-    </div>
-
-    <h2 class="section">The four breadth themes (Section C)</h2>
-    <div class="card">
-      <p style="margin-top:0">These run across the <em>whole</em> period; a Section C essay asks you to trace change in one of them from 1399 to 1509.</p>
-      <ul class="clean">
-        <li><b>Monarchy &amp; government</b> — the swing between strong and weak kingship; the council, parliament, the nobility.</li>
-        <li><b>Relations with foreign powers</b> — France above all, plus Scotland, Burgundy and Spain.</li>
-        <li><b>The economy, trade &amp; prosperity</b> — wool and cloth, merchants, towns, depressions.</li>
-        <li><b>Society &amp; the Church</b> — the gentry, social order, religious life and unrest.</li>
-      </ul>
-      <div class="bigidea" style="margin:18px 0 0">
-        <span class="eyebrow">The killer Section C argument</span>
-        <p style="font-size:1.05rem">Royal strength tracks two variables almost perfectly: <b>control of the nobility</b> and <b>control of money</b>. Weak, broke kings (Henry VI) are devoured; strong, solvent ones (Henry V, Edward IV after 1471, Henry VII) endure.</p>
-      </div>
-    </div>
-
-    <h2 class="section">What examiners reward</h2>
-    <div class="card">
-      <ul class="clean">
-        <li><b>Section A (source):</b> use the source's <b>content</b>, its <b>provenance</b> (who wrote it, when, and why) and your <b>own knowledge</b> together. It is about value for a specific enquiry, not a summary.</li>
-        <li><b>Sections B &amp; C:</b> state a clear judgement up front and defend it, rather than tacking a verdict on at the end.</li>
-        <li><b>The differentiator:</b> precise detail (names, dates, battles, treaties) used <em>in service of an argument</em>, not paraded for its own sake.</li>
+        <li><span class="yr">1486–87</span>Marries Elizabeth of York; defeats Simnel at Stoke Field.<span class="sig">Unites the houses; sees off the first pretender.</span></li>
+        <li><span class="yr">1489–96</span>Medina del Campo, Étaples, Magnus Intercursus.<span class="sig">Government by diplomacy and solvency, not glory.</span></li>
+        <li><span class="yr">1499</span>Warbeck and the Earl of Warwick executed.<span class="sig">The Yorkist claim is cleared away.</span></li>
+        <li><span class="yr">1509</span>Henry VII dies; Henry VIII succeeds peacefully.<span class="sig">The first untroubled handover of the crown in generations.</span></li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ FLASHCARDS ============ -->
-  <section class="panel" id="panel-cards" role="tabpanel" aria-labelledby="tab-cards">
-    <div class="fc-head">
-      <div>
-        <span class="eyebrow">Flashcards</span>
-        <h2 class="section" style="margin:.1em 0 0">Flip, recall, repeat</h2>
+  <!-- ================= DEPTH TOPICS ================= -->
+  <section class="panel" id="panel-depth" role="tabpanel">
+    <span class="eyebrow">Depth Topics</span>
+    <h2 class="section" style="margin-top:.1em">The detail behind the dates</h2>
+    <p class="lead">Three blocks, each with the narrative, the people, the causation, and the exam angle. Tap a heading to open it.</p>
+
+    <details class="acc" open>
+      <summary><span class="badge">1399–1455</span> The Lancastrian crisis <span class="chev">›</span></summary>
+      <div class="body">
+        <h4 class="mini">Why it matters</h4>
+        <p>This block sets up everything. A usurpation in 1399 makes the crown contestable; two strong reigns mask the problem; then a uniquely weak king brings it crashing down.</p>
+
+        <h4 class="mini">Henry IV <span class="yrtag">1399–1413</span></h4>
+        <p>Henry Bolingbroke deposed his cousin Richard II, who was childless. His claim was awkward: by strict descent the Mortimer line arguably stood closer, so Henry leaned on conquest, parliamentary approval and his male Lancastrian descent from Edward III. The reign was a fight for survival: the Percy family and Hotspur rebelled (crushed at Shrewsbury, 1403), Owain Glyndwr led a long Welsh revolt, and Archbishop Scrope rose in 1405. Henry was chronically short of money and dependent on parliament, and his health failed late on.</p>
+
+        <h4 class="mini">Henry V <span class="yrtag">1413–1422</span></h4>
+        <p>The model of strong medieval kingship. He neutralised threats early (the Southampton Plot and the Lollard rising under Oldcastle, 1414–15), then channelled the nobility's energy outward into renewed war with France. Agincourt (1415), the conquest of Normandy, and the Treaty of Troyes (1420) made him heir and regent of France and won him Catherine of Valois. He died suddenly of dysentery in 1422, leaving a baby heir and an enormous, unfinished war.</p>
+
+        <h4 class="mini">Henry VI: minority and personal rule <span class="yrtag">1422–1453</span></h4>
+        <p>A nine-month-old king meant rule by council and a damaging rivalry between Humphrey, Duke of Gloucester and Cardinal Beaufort. In France the tide turned (Joan of Arc, 1429; Charles VII crowned). Grown up, Henry proved pious, peace-seeking, easily led and financially hopeless. He lavished patronage on favourites such as Suffolk and Somerset, mismanaging the system that kept nobles loyal. Maine was surrendered (tied to the 1445 marriage to Margaret of Anjou), Normandy was lost by 1450, and Gascony fell in 1453, ending the Hundred Years' War with only Calais left.</p>
+
+        <h4 class="mini">The 1450 breaking point</h4>
+        <p>Defeat abroad detonated crisis at home: the Duke of Suffolk was impeached and murdered, and Jack Cade's Rebellion (a serious Kentish rising over corruption, taxation and the loss of France) shook the regime. Richard, Duke of York returned from Ireland positioning himself as the reformer the court had failed to be.</p>
+
+        <div class="takeaway"><span class="eyebrow">Causation in one line</span><p>By 1453 the ingredients were assembled: a king incapable of ruling, a bankrupt and discredited regime, a court faction monopolising power, and a powerful excluded magnate with a credible claim.</p></div>
+        <div class="angle"><b>Exam angle:</b> "How serious were the threats to Henry IV?"; "Why did the rule of Henry VI end in crisis by 1455?"; the specimen Section A source on royal power and popular attitudes in 1450.</div>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary><span class="badge">1455–1485</span> Wars of the Roses &amp; the Yorkist kings <span class="chev">›</span></summary>
+      <div class="body">
+        <h4 class="mini">From faction to dynasty</h4>
+        <p>The conflict escalates in stages: first a fight over who controls a broken king, then a fight over who <em>is</em> king, then a Yorkist regime that destroys itself.</p>
+
+        <h4 class="mini">Descent into war <span class="yrtag">1453–1461</span></h4>
+        <p>Henry VI's breakdown (1453) and the birth of his son that October ended York's hope of a peaceful succession and gave him the First Protectorate (1454). Henry's recovery and York's exclusion led to the First Battle of St Albans (1455), where Somerset was killed. After Ludford Bridge (1459), the Act of Accord (1460) named York heir over Henry's own son, which hardened Margaret of Anjou into the war's driving force. York was killed at Wakefield (1460); Margaret won the Second Battle of St Albans (1461) but failed to take London, and Edward of York was proclaimed king before crushing the Lancastrians at Towton (1461), the bloodiest battle ever fought on English soil.</p>
+
+        <h4 class="mini">Edward IV, first reign <span class="yrtag">1461–1470</span></h4>
+        <p>Edward owed his throne to the Earl of Warwick, but the relationship soured. His secret marriage to Elizabeth Woodville (1464) and the rise of her family alienated Warwick, as did a foreign-policy split (Warwick wanted France, Edward chose Burgundy). Warwick rebelled, allied with Edward's brother Clarence, and then with his old enemy Margaret, briefly restoring Henry VI in the Readeption of 1470. Edward fled to Burgundy.</p>
+
+        <h4 class="mini">Yorkist triumph <span class="yrtag">1471</span></h4>
+        <p>Edward returned in 1471 and won decisively: Warwick was killed at Barnet, the Lancastrian heir Edward of Westminster at Tewkesbury, and Henry VI was murdered in the Tower soon after. The Lancastrian male line was extinguished.</p>
+
+        <h4 class="mini">Edward IV, second reign <span class="yrtag">1471–1483</span></h4>
+        <p>A genuinely strong and stable reign. Edward restored royal authority and rebuilt the finances through crown lands, customs, careful avoidance of costly war, and a French pension after the Treaty of Picquigny (1475), aiming to "live of his own". But he died suddenly in 1483 leaving a twelve-year-old heir and a court split between the Woodvilles and the Hastings–Gloucester group.</p>
+
+        <h4 class="mini">Richard III <span class="yrtag">1483–1485</span></h4>
+        <p>Richard of Gloucester moved fast: he took custody of Edward V, had the princes declared illegitimate on a claimed pre-contract, and was crowned in June 1483. The Princes in the Tower then disappeared. Buckingham's Rebellion (1483) failed but signalled lost support, and when Henry Tudor invaded, the decisive treachery of the Stanleys at Bosworth (1485) left Richard dead, the last Plantagenet and the last English king to die in battle.</p>
+
+        <div class="takeaway"><span class="eyebrow">The thread</span><p>Strong kingship works (Edward IV after 1471 proves the system is sound); the danger is always a disputed succession plus a powerful subject able to exploit it.</p></div>
+        <div class="angle"><b>Exam angle:</b> "Why did civil war break out by 1459?"; "How far was the Earl of Warwick responsible for instability, 1461–1471?"; "How far was Richard III the author of his own downfall?"</div>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary><span class="badge">1485–1509</span> Henry VII <span class="chev">›</span></summary>
+      <div class="body">
+        <h4 class="mini">Government by control, not glory</h4>
+        <p>Henry's weak hereditary claim forced a style of rule built on security, solvency and the careful management of threats rather than military prestige.</p>
+
+        <h4 class="mini">Securing the throne</h4>
+        <p>He dated his reign from the day <em>before</em> Bosworth so Richard's supporters could be attainted as traitors, was crowned before marrying, and wed Elizabeth of York (1486) to unite the claims while ruling in his own right. Yorkist sympathy nonetheless persisted.</p>
+
+        <h4 class="mini">Pretenders and rebellions</h4>
+        <ul class="clean">
+          <li><b>Lambert Simnel</b> (posing as the Earl of Warwick), backed by Margaret of Burgundy and the Earl of Lincoln, was defeated at <b>Stoke Field (1487)</b>, arguably the last battle of the Wars of the Roses.</li>
+          <li><b>Perkin Warbeck</b> (posing as the younger prince) was a slow-burning threat backed in turn by Burgundy, France, Ireland and Scotland (James IV), captured in 1497 and executed in <b>1499</b>, alongside the real Earl of Warwick, clearing the Yorkist claim before the Spanish marriage.</li>
+          <li>The <b>Cornish Rebellion (1497)</b>, over taxation raised for the Scottish war, reached the outskirts of London.</li>
+        </ul>
+
+        <h4 class="mini">Government and the nobility</h4>
+        <p>Henry leaned on the royal Council, conciliar justice (Star Chamber) and the feared <b>Council Learned in the Law</b> (Bray, then Empson and Dudley) to enforce his rights. He promoted able "new men" and gentry administrators over great magnates, expanded the role of Justices of the Peace, and called parliament sparingly. The nobility were leashed by <b>bonds and recognisances</b> and by statutes against retaining and livery and maintenance (1487, 1504); attainders were used and selectively reversed as leverage.</p>
+
+        <h4 class="mini">Finance</h4>
+        <p>Solvency was the foundation of his power. He restored crown lands (Acts of Resumption), maximised customs and feudal dues (wardship, marriage), used bonds, and ran finance through the <b>Chamber</b> for tighter royal control than the slower Exchequer. He died wealthy, though the rapacity of his later years made Empson and Dudley widely hated.</p>
+
+        <h4 class="mini">Foreign policy: defensive, dynastic, commercial</h4>
+        <ul class="clean">
+          <li><b>Medina del Campo (1489)</b> — alliance with Spain and the betrothal of Arthur to Catherine of Aragon.</li>
+          <li><b>Étaples (1492)</b> — peace with France and a pension, after intervening in Brittany.</li>
+          <li><b>Magnus Intercursus (1496)</b> — a major trade treaty with Burgundy securing the cloth trade.</li>
+          <li><b>Scotland</b> — the Warbeck threat ended with the Truce of Ayton (1497) and the marriage of Margaret Tudor to James IV (Treaty of Perpetual Peace, 1502).</li>
+        </ul>
+
+        <h4 class="mini">Dynasty</h4>
+        <p>Arthur married Catherine in 1501 but died in 1502; Elizabeth of York died in 1503. The succession passed to the future Henry VIII, and in 1509 the crown changed hands peacefully for the first time in generations.</p>
+
+        <div class="takeaway"><span class="eyebrow">Judgement to carry in</span><p>Henry VII's achievement was not conquest but consolidation: he converted a weak claim into a secure, solvent, hereditary dynasty by controlling money and men.</p></div>
+        <div class="angle"><b>Exam angle:</b> "How successfully did Henry VII deal with threats to his rule?"; "To what extent did Henry VII restore royal authority?"; the 2024 Section A source on the seriousness of opposition to Henry VII.</div>
+      </div>
+    </details>
+  </section>
+
+  <!-- ================= THEMES & DEBATES ================= -->
+  <section class="panel" id="panel-themes" role="tabpanel">
+    <span class="eyebrow">Themes &amp; Debates</span>
+    <h2 class="section" style="margin-top:.1em">The breadth study, and the arguments</h2>
+    <p class="lead">Section C ranges across the whole period under one question: how did royal authority change between 1399 and 1509? Trace each strand across the reigns.</p>
+
+    <div class="card">
+      <h3 class="sub" style="margin-top:.2em">The strands of royal authority</h3>
+      <ul class="clean">
+        <li><b>Crown and nobility</b> — the "overmighty subject", retaining, livery and maintenance and "bastard feudalism"; local feuds (Neville v Percy in the north, Bonville v Courtenay in the south); statutes against retaining (1468, 1504); the contrast between Henry VI's loss of control and Henry VII's bonds and recognisances.</li>
+        <li><b>Crown and Church</b> — the Church as a prop to sacred kingship; the threat of heresy (Lollardy, Oldcastle 1414, the burning statute of 1401); clerical taxation and the king's role in senior appointments.</li>
+        <li><b>Finance and parliament</b> — ordinary versus extraordinary revenue; the principle that a king should "live of his own"; parliament's role in granting taxation; the shift to tighter Chamber finance under the Yorkists and Henry VII. Solvency equals authority.</li>
+        <li><b>Law, order and justice</b> — the king as the fountain of justice; conciliar courts and Star Chamber; Justices of the Peace; the recurring problem of enforcing order against noble retinues.</li>
+        <li><b>Relations with foreign powers</b> — France above all, plus Scotland, Burgundy and Spain; war as both a source of prestige (Henry V) and of ruin (Henry VI).</li>
+      </ul>
+      <div class="takeaway"><span class="eyebrow">The change-over-time judgement</span><p>Authority bottomed out under Henry VI, was restored by Edward IV after 1471, and was consolidated by Henry VII. The constant variable is the king's grip on the nobility and the treasury, not the institutions themselves.</p></div>
+    </div>
+
+    <h2 class="section">Key historical debates</h2>
+    <p class="lead">Examiners reward using named historians' arguments to support <em>your own</em> judgement. Below are the standard fault lines.</p>
+
+    <div class="debate">
+      <div class="d">
+        <h4>What caused the Wars of the Roses?</h4>
+        <div class="views">
+          <div class="view one"><span class="lab">Personal / governmental failure</span><span class="hist">K.B. McFarlane, Christine Carpenter</span><p>The system was sound; the wars stemmed from the personal incapacity of Henry VI and the breakdown of the relationship between king and nobility. McFarlane argued the nobility were not inherently destabilising, and that only an undermighty king need fear overmighty subjects.</p></div>
+          <div class="view two"><span class="lab">Structural / dynastic</span><span class="hist">Michael Hicks</span><p>Deeper forces mattered: the contested legitimacy left by 1399, the financial weakness of the crown, and the dynastic rivalry that the loss of France brought to a head.</p></div>
+        </div>
+      </div>
+      <div class="d">
+        <h4>How destructive were the wars?</h4>
+        <div class="views">
+          <div class="view one"><span class="lab">Limited impact</span><span class="hist">John Gillingham</span><p>Fighting was intermittent and brief; everyday life, trade and local government carried on largely undisturbed, against the lurid "Tudor myth" of total chaos.</p></div>
+          <div class="view two"><span class="lab">Serious crisis</span><span class="hist">traditional view</span><p>Repeated usurpation, the deaths of much of the high nobility, and decades of insecurity amounted to a genuine crisis of the English polity.</p></div>
+        </div>
+      </div>
+      <div class="d">
+        <h4>Richard III and the Princes in the Tower</h4>
+        <div class="views">
+          <div class="view one"><span class="lab">Traditional / Tudor</span><span class="hist">via Thomas More, Shakespeare</span><p>Richard usurped the throne and had his nephews murdered, an account shaped by writers under the Tudors and still defended by many historians on the balance of evidence.</p></div>
+          <div class="view two"><span class="lab">Revisionist / Ricardian</span><span class="hist">defenders of Richard III</span><p>The case against Richard is unproven; the Tudor narrative was propaganda, and other suspects and explanations remain possible. The verdict stays genuinely contested.</p></div>
+        </div>
+      </div>
+      <div class="d">
+        <h4>Was Henry VII a "new monarch"?</h4>
+        <div class="views">
+          <div class="view one"><span class="lab">A new departure</span><span class="hist">older "new monarchy" tradition</span><p>Henry VII restored order after decades of chaos and inaugurated a more centralised, financially independent, modern monarchy that prefigured the Tudor state.</p></div>
+          <div class="view two"><span class="lab">Continuity</span><span class="hist">Christine Carpenter, Steven Gunn, S.B. Chrimes</span><p>His methods (Chamber finance, conciliar justice, fiscal feudalism, reliance on the gentry) largely continued and refined what Edward IV had already begun. The novelty lay more in degree than in kind.</p></div>
+        </div>
       </div>
     </div>
-    <p style="color:var(--muted);margin:.4em 0">Click the card (or press <b>Space</b>) to flip. Use <b>← →</b> to move. Mark each card as known or for review; your progress is kept on this device.</p>
+
+    <div class="note-box"><b>A note on the historians:</b> these are simplified labels for revision, not full summaries of each scholar's position. Use the named historians and set texts from her own course, and aim to deploy an argument to support a judgement rather than to name-drop. Worth double-checking each attribution against her teacher's materials before quoting in an essay.</div>
+  </section>
+
+  <!-- ================= EXAM SKILLS ================= -->
+  <section class="panel" id="panel-skills" role="tabpanel">
+    <span class="eyebrow">Exam Skills</span>
+    <h2 class="section" style="margin-top:.1em">How to turn knowledge into marks</h2>
+
+    <div class="card">
+      <h3 class="sub" style="margin-top:.2em">Section A — the source question (20)</h3>
+      <p>The question asks you to <b>assess the value of the source for a specific enquiry</b>. It is not about reliability in the abstract: even a biased source is valuable as evidence of an attitude. Work through four moves:</p>
+      <ul class="clean">
+        <li><b>Content</b> — what does the source actually say that is useful for <em>this</em> enquiry? Select and quote briefly.</li>
+        <li><b>Provenance</b> — who produced it, when, in what role, for what purpose and audience? Use the attribution line.</li>
+        <li><b>Tone and emphasis</b> — what does the language reveal, and what is left out?</li>
+        <li><b>Own knowledge</b> — test the source against the historical context: does what you know confirm, extend or qualify it?</li>
+      </ul>
+      <p style="margin-bottom:0">Conclude on <b>how far the source is valuable for that precise enquiry</b>, weighing strengths against limitations. Spend around 40 minutes.</p>
+    </div>
+
+    <div class="card">
+      <h3 class="sub" style="margin-top:.2em">Section B — depth essay (16)</h3>
+      <ul class="clean">
+        <li><b>Intro:</b> a clear line of argument answering the question directly.</li>
+        <li><b>Three analytical paragraphs:</b> each makes a point, supports it with precise evidence (names, dates, events), and explains how it answers the question. Weigh the factor's importance.</li>
+        <li><b>Conclusion:</b> a substantiated overall judgement, not a summary. Roughly 40 minutes.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 class="sub" style="margin-top:.2em">Section C — breadth essay (24)</h3>
+      <ul class="clean">
+        <li><b>Range across the whole 1399–1509 span</b>: a top answer compares different reigns rather than dwelling on one.</li>
+        <li><b>Address change and continuity</b> explicitly, since this is the breadth skill being tested.</li>
+        <li><b>Sustain one argument</b> throughout and reach a clear, supported judgement. Around 50 minutes.</li>
+      </ul>
+      <div class="angle"><b>Judgement scaffold:</b> "The most significant factor was X, because it operated across the whole period and shaped the others; Y mattered but was usually contingent on it, as the contrast between [reign] and [reign] shows."</div>
+    </div>
+
+    <div class="card">
+      <h3 class="sub" style="margin-top:.2em">Common pitfalls</h3>
+      <ul class="clean">
+        <li>Narrating events instead of analysing them against the question.</li>
+        <li>In Section C, sticking to one reign and ignoring the full date range.</li>
+        <li>In Section A, summarising the source rather than evaluating its value.</li>
+        <li>Listing factors without weighing them or reaching a judgement.</li>
+        <li>Name-dropping historians without using their argument.</li>
+      </ul>
+      <div class="note-box" style="margin-bottom:0">Assessment objectives can vary by series, so confirm the exact AO weightings and timings with her teacher or the current Pearson specification.</div>
+    </div>
+
+    <h2 class="section">Key terms glossary</h2>
+    <div class="card">
+      <dl class="gloss">
+        <div><dt>Usurpation</dt><dd>Seizing the crown without a clear hereditary right, as in 1399, 1461, 1483 and 1485.</dd></div>
+        <div><dt>Legitimacy</dt><dd>The accepted right to rule, by descent, coronation, parliamentary recognition or conquest.</dd></div>
+        <div><dt>Minority</dt><dd>The period when a monarch is too young to rule, governed by a council or protector (Henry VI from 1422).</dd></div>
+        <div><dt>Protectorate</dt><dd>Rule by a Protector during a king's incapacity, as York held during Henry VI's illness.</dd></div>
+        <div><dt>Act of Accord (1460)</dt><dd>Settlement naming York as Henry VI's heir, disinheriting Henry's own son and inflaming Margaret of Anjou.</dd></div>
+        <div><dt>Readeption (1470)</dt><dd>The brief restoration of Henry VI by Warwick after Edward IV fled.</dd></div>
+        <div><dt>Bastard feudalism</dt><dd>The late-medieval system in which lords retained followers by pay and contract (indentures) rather than land tenure. A debated term: not inherently corrupting, but open to abuse.</dd></div>
+        <div><dt>Retaining</dt><dd>A lord maintaining a body of armed or liveried followers, restricted by statute in 1468 and 1504.</dd></div>
+        <div><dt>Livery and maintenance</dt><dd>Giving followers a lord's badge or uniform (livery) and backing them in disputes (maintenance), a source of local disorder.</dd></div>
+        <div><dt>Overmighty subject</dt><dd>A magnate powerful enough to rival or coerce the crown, such as the Earl of Warwick.</dd></div>
+        <div><dt>Attainder</dt><dd>An Act of Parliament declaring someone a traitor, forfeiting their lands and titles; reversible as a tool of royal leverage.</dd></div>
+        <div><dt>Bond and recognisance</dt><dd>Written financial promises of good behaviour, with penalties, used heavily by Henry VII to control the nobility.</dd></div>
+        <div><dt>Benevolence</dt><dd>A "voluntary" gift of money to the crown, in practice a forced loan.</dd></div>
+        <div><dt>Council Learned in the Law</dt><dd>Henry VII's body, associated with Empson and Dudley, that enforced the king's financial rights.</dd></div>
+        <div><dt>Star Chamber</dt><dd>The royal council sitting as a court, used to discipline the powerful and enforce order.</dd></div>
+        <div><dt>Chamber finance</dt><dd>Running royal revenue through the king's Chamber for tighter, faster control than the Exchequer.</dd></div>
+        <div><dt>"Living of his own"</dt><dd>The expectation that a king fund government from ordinary revenue (crown lands, customs, feudal dues) without frequent taxation.</dd></div>
+        <div><dt>Pretender</dt><dd>A claimant impersonating someone with a royal claim, such as Simnel and Warbeck.</dd></div>
+        <div><dt>Lollardy</dt><dd>An English heretical movement inspired by Wyclif, treated as a political as well as religious threat.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ================= FLASHCARDS ================= -->
+  <section class="panel" id="panel-cards" role="tabpanel">
+    <span class="eyebrow">Flashcards</span>
+    <h2 class="section" style="margin:.1em 0 0">Flip, recall, repeat</h2>
+    <p style="color:var(--muted);margin:.4em 0">Click the card (or press <b>Space</b>) to flip. Use <b>← →</b> to move. Mark each as known or for review; progress is kept on this device.</p>
 
     <div class="chips" id="fc-chips"></div>
-
-    <div class="fc-meta">
-      <span id="fc-counter">Card 1 of 1</span>
-      <span id="fc-knowncount">0 known</span>
-    </div>
+    <div class="fc-meta"><span id="fc-counter">Card 1 of 1</span><span id="fc-knowncount">0 known</span></div>
     <div class="progress"><span id="fc-progress" style="width:0%"></span></div>
 
     <div class="scene">
       <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-label="Flashcard, click to flip">
-        <div class="face front">
-          <span class="cat" id="fc-cat-front"></span>
-          <div class="q" id="fc-front"></div>
-          <span class="hint">click to reveal</span>
-        </div>
-        <div class="face back">
-          <span class="cat" id="fc-cat-back"></span>
-          <div class="a" id="fc-back"></div>
-          <span class="hint">click to flip back</span>
-        </div>
+        <div class="face front"><span class="cat" id="fc-cat-front"></span><div class="q" id="fc-front"></div><span class="hint">click to reveal</span></div>
+        <div class="face back"><span class="cat" id="fc-cat-back"></span><div class="a" id="fc-back"></div><span class="hint">click to flip back</span></div>
       </div>
     </div>
 
@@ -446,12 +586,12 @@
     </div>
   </section>
 
-  <!-- ============ QUIZ ============ -->
-  <section class="panel" id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz">
+  <!-- ================= QUIZ ================= -->
+  <section class="panel" id="panel-quiz" role="tabpanel">
     <div class="quiz-intro">
       <span class="eyebrow">Quiz</span>
-      <h2 class="section" style="margin:.1em 0 .2em">Twelve questions</h2>
-      <p style="color:var(--muted);max-width:520px;margin:0 auto 16px">Pick an answer to see whether it is right and why. One run-through covers the spine of the whole period.</p>
+      <h2 class="section" style="margin:.1em 0 .2em">Twenty questions</h2>
+      <p style="color:var(--muted);max-width:540px;margin:0 auto 16px">Recall, analysis, source skill and historiography. Pick an answer to see whether it is right and why.</p>
     </div>
     <div id="quiz-body"></div>
   </section>
@@ -465,293 +605,205 @@
 </footer>
 
 <script>
-/* ---------- Tudor rose injection ---------- */
 (function(){
   const tpl=document.getElementById('rose-svg').innerHTML;
   document.getElementById('masthead-rose').innerHTML=tpl;
-  const f=document.getElementById('foot-rose');
-  f.innerHTML=tpl; f.querySelector('svg').setAttribute('width','40'); f.querySelector('svg').setAttribute('height','40');
+  const f=document.getElementById('foot-rose');f.innerHTML=tpl;
+  f.querySelector('svg').setAttribute('width','40');f.querySelector('svg').setAttribute('height','40');
 })();
 
-/* ---------- safe storage ---------- */
-const store={
-  get(k){try{return localStorage.getItem(k);}catch(e){return this.mem&&this.mem[k];}},
-  set(k,v){try{localStorage.setItem(k,v);}catch(e){this.mem=this.mem||{};this.mem[k]=v;}},
-  mem:{}
-};
+const store={get(k){try{return localStorage.getItem(k);}catch(e){return this.mem&&this.mem[k];}},set(k,v){try{localStorage.setItem(k,v);}catch(e){this.mem=this.mem||{};this.mem[k]=v;}},mem:{}};
 
-/* ---------- Tabs ---------- */
 const tabs=[...document.querySelectorAll('.tab')];
 function showPanel(name){
-  tabs.forEach(t=>{
-    const on=t.dataset.panel===name;
-    t.setAttribute('aria-selected',on);
-  });
+  tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.panel===name));
   document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+name));
   window.scrollTo({top:0,behavior:'smooth'});
 }
 tabs.forEach(t=>t.addEventListener('click',()=>showPanel(t.dataset.panel)));
 document.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',()=>showPanel(b.dataset.jump)));
 
-/* ---------- Flashcard data ---------- */
+/* ---------- Flashcards ---------- */
 const CARDS=[
-  // Monarchs
-  {c:"Monarchs",f:"Henry IV (1399–1413)",b:"Usurper who deposed Richard II. Spent the reign suppressing rebellions (the Percys and Hotspur, Owain Glyndŵr in Wales). Founded the Lancastrian dynasty on contested legitimacy."},
-  {c:"Monarchs",f:"Henry V (1413–1422)",b:"The warrior-king. Won Agincourt (1415) and the Treaty of Troyes (1420), which made him heir to the French throne. Died young at the dynasty's high-water mark."},
-  {c:"Monarchs",f:"Henry VI (1422–61 & 1470–71)",b:"Succeeded as a nine-month-old baby. Grew into a pious but weak and mentally fragile king. Lost the Hundred Years' War; his breakdown in 1453 triggered the crisis."},
-  {c:"Monarchs",f:"Edward IV (1461–70 & 1471–83)",b:"Able, charismatic Yorkist king. Restored royal authority and Crown finances, especially in a stable second reign after 1471."},
-  {c:"Monarchs",f:"Edward V (1483)",b:"Boy king who was never crowned. One of the Princes in the Tower; disappeared after his uncle took the throne."},
-  {c:"Monarchs",f:"Richard III (1483–1485)",b:"Edward IV's brother, who took his young nephew's throne. The last Plantagenet king; defeated and killed at Bosworth."},
-  {c:"Monarchs",f:"Henry VII (1485–1509)",b:"Won the crown by conquest with a weak hereditary claim, then ruled by ruthless control. Founded the Tudor dynasty and died peacefully, securing the succession."},
-  // Key figures
-  {c:"Key Figures",f:"Richard, Duke of York",b:"Rival claimant with a strong hereditary claim. His ambition lit the fuse of the wars; named Henry VI's heir by the Act of Accord, then killed at Wakefield in 1460."},
-  {c:"Key Figures",f:"Margaret of Anjou",b:"Henry VI's queen and the driving force of the Lancastrian cause, leading its armies while the king was incapable."},
-  {c:"Key Figures",f:"The Earl of Warwick, \u201cthe Kingmaker\u201d",b:"The over-mighty noble who made and unmade kings, backing Edward IV then turning against him. Killed at the Battle of Barnet in 1471."},
-  // Dates & events
+  {c:"Monarchs",f:"Henry IV (1399–1413)",b:"Usurper who deposed Richard II. Spent the reign suppressing rebellions (the Percys and Hotspur at Shrewsbury 1403, Glyndwr in Wales, Scrope 1405). Founded the Lancastrian dynasty on contested legitimacy and weak finances."},
+  {c:"Monarchs",f:"Henry V (1413–1422)",b:"The model warrior-king. Crushed the Southampton Plot and Lollard rising (1414–15), won Agincourt (1415) and the Treaty of Troyes (1420). Died of dysentery, leaving a baby heir and an unfinished war."},
+  {c:"Monarchs",f:"Henry VI (1422–61 & 1470–71)",b:"Succeeded as a nine-month-old baby; pious, peace-seeking, easily led and financially hopeless. Lost the Hundred Years' War; his breakdown in 1453 triggered the crisis. Murdered in the Tower in 1471."},
+  {c:"Monarchs",f:"Edward IV (1461–70 & 1471–83)",b:"Able, charismatic Yorkist king. Won Towton; fell out with Warwick; was restored in 1471. His stable second reign restored royal authority and finances, but he died leaving a boy heir."},
+  {c:"Monarchs",f:"Edward V (1483)",b:"Boy king, never crowned. One of the Princes in the Tower; declared illegitimate and disappeared after his uncle took the throne."},
+  {c:"Monarchs",f:"Richard III (1483–1485)",b:"Edward IV's brother, who took his nephew's throne on a claimed pre-contract. The last Plantagenet king; killed at Bosworth after the Stanleys' betrayal."},
+  {c:"Monarchs",f:"Henry VII (1485–1509)",b:"Won the crown by conquest with a weak claim, then ruled by control and solvency. Saw off pretenders, leashed the nobility, died wealthy, and secured a peaceful succession."},
+  {c:"Key Figures",f:"Richard, Duke of York",b:"Rival claimant with a strong hereditary claim. Held the First Protectorate; named heir by the Act of Accord; killed at Wakefield in 1460."},
+  {c:"Key Figures",f:"Margaret of Anjou",b:"Henry VI's queen and the driving force of the Lancastrian cause, radicalised by the disinheriting of her son in 1460. Won the Second Battle of St Albans but failed to take London."},
+  {c:"Key Figures",f:"The Earl of Warwick, \u201cthe Kingmaker\u201d",b:"The overmighty noble who raised up Edward IV then turned against him, briefly restoring Henry VI in 1470. Killed at the Battle of Barnet in 1471."},
+  {c:"Key Figures",f:"Edmund Beaufort, Duke of Somerset",b:"Henry VI's chief favourite and York's great rival, blamed for the loss of France. Killed at the First Battle of St Albans in 1455."},
+  {c:"Key Figures",f:"Empson and Dudley",b:"Henry VII's financial enforcers in the Council Learned in the Law. Widely hated for their rapacity; executed under Henry VIII to mark a fresh start."},
   {c:"Dates & Events",f:"1399",b:"Henry Bolingbroke deposes Richard II to become Henry IV. The \u201coriginal sin\u201d: the crown is shown to be seizable by force."},
-  {c:"Dates & Events",f:"1415",b:"The Battle of Agincourt. Henry V's celebrated victory over France."},
-  {c:"Dates & Events",f:"1420",b:"The Treaty of Troyes makes Henry V heir to the French throne and weds him to Catherine of Valois."},
-  {c:"Dates & Events",f:"1450",b:"Loss of Normandy and Jack Cade's Rebellion. The regime's competence collapses in public."},
-  {c:"Dates & Events",f:"1453",b:"Henry VI's mental breakdown, and the loss of the Hundred Years' War (all but Calais). The trigger for the conflict."},
-  {c:"Dates & Events",f:"1455",b:"First Battle of St Albans, the conventional start of the Wars of the Roses. A faction fight rather than a fight for the crown."},
+  {c:"Dates & Events",f:"1415",b:"The Battle of Agincourt: Henry V's celebrated victory, the same year he crushed the Southampton Plot."},
+  {c:"Dates & Events",f:"1420",b:"The Treaty of Troyes makes Henry V heir and regent of France and weds him to Catherine of Valois."},
+  {c:"Dates & Events",f:"1450",b:"Loss of Normandy, the fall and murder of the Duke of Suffolk, and Jack Cade's Rebellion. The regime's competence collapses in public."},
+  {c:"Dates & Events",f:"1453",b:"Henry VI's mental breakdown and the loss of the Hundred Years' War (all but Calais). The birth of Prince Edward ends York's hope of peaceful succession."},
+  {c:"Dates & Events",f:"1455",b:"First Battle of St Albans, the conventional start of the Wars of the Roses. Somerset is killed; it is a faction fight, not yet a fight for the crown."},
   {c:"Dates & Events",f:"1460",b:"The Act of Accord names York as Henry VI's heir over the king's own son. York is then killed at the Battle of Wakefield."},
-  {c:"Dates & Events",f:"1461",b:"The Battle of Towton, the bloodiest battle ever fought on English soil. York's son wins and becomes Edward IV."},
-  {c:"Dates & Events",f:"1471",b:"Battles of Barnet and Tewkesbury. Warwick is killed, Henry VI's heir is killed and Henry VI is murdered. The Yorkist throne is secured."},
-  {c:"Dates & Events",f:"1483",b:"Edward IV dies suddenly. Richard, Duke of Gloucester takes the throne as Richard III, and the Princes in the Tower disappear."},
+  {c:"Dates & Events",f:"1461",b:"The Battle of Towton, the bloodiest battle on English soil. York's son wins and becomes Edward IV."},
+  {c:"Dates & Events",f:"1470",b:"The Readeption: Warwick, allied with Clarence and Margaret, briefly restores Henry VI. Edward IV flees to Burgundy."},
+  {c:"Dates & Events",f:"1471",b:"Battles of Barnet and Tewkesbury. Warwick is killed, the Lancastrian heir is killed and Henry VI is murdered. The Yorkist throne is secured."},
+  {c:"Dates & Events",f:"1483",b:"Edward IV dies suddenly. Richard of Gloucester takes the throne as Richard III, and the Princes in the Tower disappear. Buckingham's rebellion fails."},
   {c:"Dates & Events",f:"1485",b:"The Battle of Bosworth. Henry Tudor defeats and kills Richard III, ending the Plantagenet line and beginning the Tudors."},
   {c:"Dates & Events",f:"1486",b:"Henry VII marries Elizabeth of York, uniting the houses of Lancaster and York: the Tudor rose."},
   {c:"Dates & Events",f:"1487",b:"The Battle of Stoke Field defeats the pretender Lambert Simnel. Often called the true last battle of the Wars of the Roses."},
-  {c:"Dates & Events",f:"1499",b:"The pretender Perkin Warbeck, who had posed as the younger Prince in the Tower, is executed."},
+  {c:"Dates & Events",f:"1497",b:"The Cornish Rebellion, over taxation for the Scottish war, reaches London. Warbeck is captured the same year."},
+  {c:"Dates & Events",f:"1499",b:"The pretender Perkin Warbeck is executed, alongside the real Earl of Warwick, clearing the Yorkist claim before the Spanish marriage."},
   {c:"Dates & Events",f:"1509",b:"Henry VII dies and Henry VIII succeeds peacefully: the first untroubled handover of the crown in generations."},
-  // Treaties & foreign policy
-  {c:"Treaties & Foreign",f:"Treaty of Medina del Campo (1489)",b:"Alliance with Spain, including the betrothal of Prince Arthur to Catherine of Aragon. A diplomatic coup recognising the new dynasty."},
-  {c:"Treaties & Foreign",f:"Treaty of Étaples (1492)",b:"Treaty with France: a French pension to Henry VII and an end to French support for Perkin Warbeck."},
+  {c:"Treaties & Foreign",f:"Treaty of Troyes (1420)",b:"The peak of the French war: Henry V recognised as heir and regent of France. Its later collapse discredited the Lancastrian regime."},
+  {c:"Treaties & Foreign",f:"Treaty of Picquigny (1475)",b:"Edward IV withdrew from France in return for a large pension, helping him to \u201clive of his own\u201d and avoid costly war."},
+  {c:"Treaties & Foreign",f:"Treaty of Medina del Campo (1489)",b:"Alliance with Spain and the betrothal of Prince Arthur to Catherine of Aragon: a coup recognising the new dynasty."},
+  {c:"Treaties & Foreign",f:"Treaty of Étaples (1492)",b:"Peace with France and a French pension to Henry VII, ending French support for Perkin Warbeck, after the Brittany crisis."},
   {c:"Treaties & Foreign",f:"Magnus Intercursus (1496)",b:"A major trade treaty with Burgundy and the Netherlands, securing the vital English cloth trade."},
-  {c:"Treaties & Foreign",f:"Treaty of Troyes (1420)",b:"The peak of the French war: Henry V recognised as heir to France and regent. Its later collapse discredited the Lancastrian regime."},
-  // Concepts & significance
-  {c:"Concepts",f:"The \u201cover-mighty subject\u201d / bastard feudalism",b:"Great nobles maintained private retinues and armies. The Crown's ability to control them is the recurring variable that decides royal strength."},
-  {c:"Concepts",f:"Bonds and recognisances",b:"Henry VII's financial leashes on the nobility: written promises and penalties that kept powerful men dependent on royal goodwill."},
-  {c:"Concepts",f:"The Council Learned in the Law",b:"Henry VII's body (associated with Empson and Dudley) that enforced the king's financial rights, feared and resented by the nobility."},
-  {c:"Concepts",f:"The unifying argument of the period",b:"Royal strength tracks two things: control of the nobility and control of money. Strong, solvent kings endure; weak, broke ones are devoured."},
-  {c:"Concepts",f:"Why 1399 matters so much",b:"Deposing Richard II made legitimacy contestable. Every later usurpation (1461, 1483, 1485) draws on the precedent that a crown can be taken."},
-  {c:"Concepts",f:"Significance of 1485 & 1509",b:"Bosworth ends the Plantagenets but secures nothing; the peaceful 1509 succession is what finally settles the century-long question of legitimacy."}
+  {c:"Treaties & Foreign",f:"Treaty of Perpetual Peace (1502)",b:"Peace with Scotland sealed by the marriage of Margaret Tudor to James IV, following the Truce of Ayton (1497)."},
+  {c:"Concepts",f:"The \u201covermighty subject\u201d",b:"A magnate powerful enough to rival or coerce the crown. Warwick is the prime example; controlling such men is the recurring test of kingship."},
+  {c:"Concepts",f:"Bastard feudalism",b:"Lords retaining followers by pay and indenture rather than land. A debated term: not inherently corrupting, but open to abuse through livery and maintenance."},
+  {c:"Concepts",f:"Bonds and recognisances",b:"Henry VII's financial leashes on the nobility: written promises with penalties that kept powerful men dependent on royal goodwill."},
+  {c:"Concepts",f:"The Council Learned in the Law",b:"Henry VII's body (Bray, then Empson and Dudley) that enforced the king's financial rights, feared and resented by the nobility."},
+  {c:"Concepts",f:"Chamber finance",b:"Running royal revenue through the king's Chamber for tighter, faster control than the Exchequer. Refined by the Yorkists and Henry VII."},
+  {c:"Concepts",f:"\u201cLiving of his own\u201d",b:"The expectation that a king fund government from ordinary revenue (crown lands, customs, feudal dues) without frequent taxation. Solvency underpinned authority."},
+  {c:"Concepts",f:"Attainder",b:"An Act of Parliament declaring someone a traitor and forfeiting their lands. Henry VII used and selectively reversed attainders as leverage."},
+  {c:"Concepts",f:"The unifying argument",b:"Royal strength tracks control of the nobility and control of money. Strong, solvent kings endure; weak, broke ones are devoured."},
+  {c:"Concepts",f:"Significance of 1485 & 1509",b:"Bosworth ends the Plantagenets but secures nothing; the peaceful 1509 succession is what finally settles the century-long question of legitimacy."},
+  {c:"Historians",f:"K.B. McFarlane",b:"Argued the nobility were not inherently destabilising and that the wars stemmed from royal failure: only an undermighty king need fear overmighty subjects."},
+  {c:"Historians",f:"Christine Carpenter",b:"Located the crisis in the breakdown of the working relationship between king and nobility, centred on Henry VI's personal incapacity. Stresses continuity from Yorkist to Tudor methods."},
+  {c:"Historians",f:"Michael Hicks",b:"Emphasised structural and dynastic causes of the wars: contested legitimacy from 1399, crown finances, and the dynastic rivalry sharpened by the loss of France."},
+  {c:"Historians",f:"John Gillingham",b:"Argued the Wars of the Roses were intermittent and less destructive to everyday life than the lurid \u201cTudor myth\u201d suggested."},
+  {c:"Historians",f:"The \u201cnew monarchy\u201d debate",b:"An older tradition saw Henry VII as inaugurating a new, centralised monarchy; revisionists (Carpenter, Gunn, Chrimes) stress strong continuity with Edward IV's methods."},
+  {c:"Key Terms",f:"Usurpation",b:"Seizing the crown without a clear hereditary right, as in 1399, 1461, 1483 and 1485."},
+  {c:"Key Terms",f:"Readeption",b:"The brief restoration of Henry VI by Warwick in 1470 after Edward IV fled."},
+  {c:"Key Terms",f:"Retaining / livery and maintenance",b:"A lord keeping liveried followers and backing them in disputes, a source of disorder. Restricted by statute in 1468 and 1504."},
+  {c:"Key Terms",f:"Pretender",b:"A claimant impersonating someone with a royal claim, such as Lambert Simnel and Perkin Warbeck."},
+  {c:"Key Terms",f:"Lollardy",b:"An English heretical movement inspired by Wyclif, treated as a political as well as religious threat (Oldcastle, 1414)."},
+  {c:"Key Terms",f:"Star Chamber",b:"The royal council sitting as a court, used to discipline the powerful and enforce order."}
 ];
 
-/* ---------- Flashcard logic ---------- */
-let fcOrder=[...CARDS.keys()];
-let fcIdx=0;
-let fcFilter="All";
+let fcOrder=[...CARDS.keys()],fcIdx=0,fcFilter="All";
 let known=JSON.parse(store.get('lyh_known')||"{}");
-
-const els={
-  card:document.getElementById('flashcard'),
-  front:document.getElementById('fc-front'),
-  back:document.getElementById('fc-back'),
-  catF:document.getElementById('fc-cat-front'),
-  catB:document.getElementById('fc-cat-back'),
-  counter:document.getElementById('fc-counter'),
-  knownCount:document.getElementById('fc-knowncount'),
-  prog:document.getElementById('fc-progress'),
-  chips:document.getElementById('fc-chips')
-};
+const els={card:document.getElementById('flashcard'),front:document.getElementById('fc-front'),back:document.getElementById('fc-back'),catF:document.getElementById('fc-cat-front'),catB:document.getElementById('fc-cat-back'),counter:document.getElementById('fc-counter'),knownCount:document.getElementById('fc-knowncount'),prog:document.getElementById('fc-progress'),chips:document.getElementById('fc-chips')};
 
 function categories(){return ["All",...[...new Set(CARDS.map(c=>c.c))]];}
-function filtered(){
-  return fcOrder.filter(i=>fcFilter==="All"||CARDS[i].c===fcFilter);
-}
+function filtered(){return fcOrder.filter(i=>fcFilter==="All"||CARDS[i].c===fcFilter);}
 function keyFor(i){return CARDS[i].f;}
-
 function buildChips(){
   els.chips.innerHTML="";
   categories().forEach(cat=>{
-    const b=document.createElement('button');
-    b.className="chip";b.textContent=cat;
+    const b=document.createElement('button');b.className="chip";b.textContent=cat;
     b.setAttribute('aria-pressed',cat===fcFilter);
     b.addEventListener('click',()=>{fcFilter=cat;fcIdx=0;buildChips();renderCard();});
     els.chips.appendChild(b);
   });
 }
-
 function renderCard(){
-  const list=filtered();
-  if(list.length===0){return;}
-  if(fcIdx>=list.length)fcIdx=0;
-  if(fcIdx<0)fcIdx=list.length-1;
-  const i=list[fcIdx];
-  const card=CARDS[i];
+  const list=filtered();if(list.length===0)return;
+  if(fcIdx>=list.length)fcIdx=0;if(fcIdx<0)fcIdx=list.length-1;
+  const i=list[fcIdx],card=CARDS[i];
   els.card.classList.remove('flipped');
-  els.front.textContent=card.f;
-  els.back.textContent=card.b;
-  els.catF.textContent=card.c;
-  els.catB.textContent=card.c;
-  els.counter.textContent=`Card ${fcIdx+1} of ${list.length}`;
+  els.front.textContent=card.f;els.back.textContent=card.b;
+  els.catF.textContent=card.c;els.catB.textContent=card.c;
+  els.counter.textContent="Card "+(fcIdx+1)+" of "+list.length;
   const isKnown=!!known[keyFor(i)];
-  document.getElementById('fc-known').textContent=isKnown?"✓ Known":"✓ I know this";
-  document.getElementById('fc-known').classList.toggle('primary',!isKnown);
-  document.getElementById('fc-known').classList.toggle('ghost',isKnown);
+  const kb=document.getElementById('fc-known');
+  kb.textContent=isKnown?"✓ Known":"✓ I know this";
+  kb.classList.toggle('primary',!isKnown);kb.classList.toggle('ghost',isKnown);
   updateProgress();
 }
 function updateProgress(){
-  const total=CARDS.length;
-  const k=Object.keys(known).filter(key=>known[key]).length;
-  els.knownCount.textContent=`${k} of ${total} known`;
+  const total=CARDS.length,k=Object.keys(known).filter(key=>known[key]).length;
+  els.knownCount.textContent=k+" of "+total+" known";
   els.prog.style.width=(total?Math.round(k/total*100):0)+"%";
 }
 function flip(){els.card.classList.toggle('flipped');}
 function next(){fcIdx++;renderCard();}
 function prev(){fcIdx--;renderCard();}
-
 document.getElementById('fc-flip').addEventListener('click',flip);
 els.card.addEventListener('click',flip);
-els.card.addEventListener('keydown',e=>{
-  if(e.code==='Space'||e.code==='Enter'){e.preventDefault();flip();}
-});
+els.card.addEventListener('keydown',e=>{if(e.code==='Space'||e.code==='Enter'){e.preventDefault();flip();}});
 document.getElementById('fc-next').addEventListener('click',next);
 document.getElementById('fc-prev').addEventListener('click',prev);
 document.getElementById('fc-known').addEventListener('click',()=>{
-  const i=filtered()[fcIdx];const key=keyFor(i);
-  known[key]=!known[key];store.set('lyh_known',JSON.stringify(known));
-  renderCard();
+  const i=filtered()[fcIdx],key=keyFor(i);
+  known[key]=!known[key];store.set('lyh_known',JSON.stringify(known));renderCard();
   if(known[key])setTimeout(next,250);
 });
 document.getElementById('fc-review').addEventListener('click',()=>{
-  const i=filtered()[fcIdx];const key=keyFor(i);
-  known[key]=false;store.set('lyh_known',JSON.stringify(known));renderCard();
+  const i=filtered()[fcIdx],key=keyFor(i);known[key]=false;store.set('lyh_known',JSON.stringify(known));renderCard();
 });
 document.getElementById('fc-shuffle').addEventListener('click',()=>{
   for(let i=fcOrder.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[fcOrder[i],fcOrder[j]]=[fcOrder[j],fcOrder[i]];}
   fcIdx=0;renderCard();
 });
-document.getElementById('fc-reset').addEventListener('click',()=>{
-  known={};store.set('lyh_known','{}');renderCard();
-});
-
-// keyboard arrows when on flashcards
+document.getElementById('fc-reset').addEventListener('click',()=>{known={};store.set('lyh_known','{}');renderCard();});
 document.addEventListener('keydown',e=>{
   if(!document.getElementById('panel-cards').classList.contains('active'))return;
-  if(e.code==='ArrowRight'){next();}
-  if(e.code==='ArrowLeft'){prev();}
+  if(e.code==='ArrowRight')next();if(e.code==='ArrowLeft')prev();
 });
+buildChips();renderCard();
 
-buildChips();
-renderCard();
-
-/* ---------- Quiz data ---------- */
+/* ---------- Quiz ---------- */
 const QUIZ=[
-  {q:"Whom did Henry IV depose in 1399 to take the throne?",
-   o:["Richard II","Edward III","Henry VI","Richard III"],a:0,
-   e:"Henry Bolingbroke deposed <b>Richard II</b>. This usurpation is the root of the century's legitimacy crisis."},
-  {q:"Which 1420 treaty named Henry V heir to the French throne?",
-   o:["The Treaty of Étaples","The Treaty of Troyes","The Treaty of Picquigny","The Treaty of Medina del Campo"],a:1,
-   e:"The <b>Treaty of Troyes</b> recognised Henry V as heir and regent of France, the high point of the French war."},
-  {q:"What in 1453 is usually seen as the trigger for the Wars of the Roses?",
-   o:["The death of Edward IV","Jack Cade's Rebellion","Henry VI's mental breakdown and the loss of the French war","The Battle of Bosworth"],a:2,
-   e:"<b>Henry VI's collapse</b>, alongside losing the Hundred Years' War, created an incapable king and an opening for Richard of York."},
-  {q:"Which 1461 battle was the bloodiest ever fought on English soil?",
-   o:["St Albans","Towton","Tewkesbury","Bosworth"],a:1,
-   e:"<b>Towton</b> was vast and bloody; Edward of York's victory there made him Edward IV."},
-  {q:"By what nickname is the Earl of Warwick known?",
-   o:["The Protector","The Kingmaker","The Usurper","The Lord of the North"],a:1,
-   e:"\u201cThe <b>Kingmaker</b>\u201d: he raised up and tore down kings until he was killed at Barnet in 1471."},
-  {q:"What was the outcome of the battles of Barnet and Tewkesbury in 1471?",
-   o:["Henry VI was restored to power","The Lancastrian cause was crushed and the Yorkist throne secured","Richard III seized the crown","Henry Tudor won the throne"],a:1,
-   e:"Warwick and Henry VI's heir were killed and Henry VI murdered. <b>Edward IV's throne was secured</b> for a stable second reign."},
-  {q:"Who took the throne as Richard III in 1483, displacing his nephew?",
-   o:["The Duke of Buckingham","The Earl of Warwick","Richard, Duke of Gloucester","Henry Tudor"],a:2,
-   e:"<b>Richard, Duke of Gloucester</b>, Edward IV's brother, became Richard III; the Princes in the Tower then vanished."},
-  {q:"At which 1485 battle did Henry Tudor defeat Richard III?",
-   o:["Bosworth","Stoke Field","Tewkesbury","Wakefield"],a:0,
-   e:"<b>Bosworth</b> ended the Plantagenet line and began the Tudor dynasty, though Henry VII's position was far from safe."},
-  {q:"Whom did Henry VII marry in 1486 to unite Lancaster and York?",
-   o:["Margaret of Anjou","Catherine of Aragon","Elizabeth of York","Margaret Beaufort"],a:2,
-   e:"Marrying <b>Elizabeth of York</b> merged the rival claims and produced the symbolic Tudor rose."},
-  {q:"Which pretender claimed to be the Earl of Warwick and was beaten at Stoke Field in 1487?",
-   o:["Perkin Warbeck","Lambert Simnel","Edward of Westminster","The Earl of Lincoln"],a:1,
-   e:"<b>Lambert Simnel</b>; Stoke Field is often called the real final battle of the Wars of the Roses."},
-  {q:"What financial instruments did Henry VII use to keep the nobility in check?",
-   o:["Bonds and recognisances","Tonnage and poundage","Scutage","Benevolences alone"],a:0,
-   e:"<b>Bonds and recognisances</b> bound nobles by written penalty, making them dependent on royal goodwill."},
-  {q:"Why is the 1509 succession so significant for this period?",
-   o:["It restored the Plantagenets","It was the first peaceful, untroubled handover of the crown in generations","It ended the Hundred Years' War","It united England and Scotland"],a:1,
-   e:"Henry VIII succeeded without challenge: the <b>century-long question of legitimacy was finally settled</b>."}
+  {q:"Whom did Henry IV depose in 1399 to take the throne?",o:["Richard II","Edward III","Henry VI","Richard III"],a:0,e:"Henry Bolingbroke deposed <b>Richard II</b>, the root of the century's legitimacy crisis."},
+  {q:"Which 1420 treaty named Henry V heir and regent of France?",o:["The Treaty of Étaples","The Treaty of Troyes","The Treaty of Picquigny","The Treaty of Medina del Campo"],a:1,e:"The <b>Treaty of Troyes</b> was the high point of the French war."},
+  {q:"Which two threats did Henry V crush at the very start of his reign in 1414–15?",o:["The Cornish rising and Cade's revolt","The Southampton Plot and a Lollard rising","Buckingham's rebellion and Stoke Field","The Percy revolt and Glyndwr"],a:1,e:"He neutralised the <b>Southampton Plot</b> and the <b>Lollard rising</b> under Oldcastle before turning to France."},
+  {q:"What event in 1453 is usually seen as the trigger for the Wars of the Roses?",o:["The death of Edward IV","Jack Cade's Rebellion","Henry VI's breakdown and the loss of the French war","The Battle of Bosworth"],a:2,e:"<b>Henry VI's collapse</b>, with the lost war and the birth of a rival heir, created the opening for York."},
+  {q:"What did the Act of Accord (1460) do?",o:["Named York as Henry VI's heir, disinheriting the king's son","Restored Henry VI to the throne","Ended the Hundred Years' War","Crowned Edward IV"],a:0,e:"By disinheriting Prince Edward, it <b>radicalised Margaret of Anjou</b> and made compromise impossible."},
+  {q:"Which 1461 battle was the bloodiest ever fought on English soil?",o:["St Albans","Towton","Tewkesbury","Bosworth"],a:1,e:"<b>Towton</b>; Edward of York's victory there made him Edward IV."},
+  {q:"What soured Edward IV's relationship with the Earl of Warwick?",o:["Edward's defeat at Towton","Edward's secret marriage to Elizabeth Woodville and a Burgundian foreign policy","Warwick's claim to the throne","The murder of Henry VI"],a:1,e:"The <b>Woodville marriage</b> and the choice of Burgundy over France pushed Warwick into rebellion."},
+  {q:"What was the Readeption of 1470?",o:["Edward IV's coronation","The brief restoration of Henry VI by Warwick","Henry VII's seizure of power","The Treaty with France"],a:1,e:"Warwick, allied with Clarence and Margaret, briefly <b>restored Henry VI</b> while Edward fled to Burgundy."},
+  {q:"What was the outcome of Barnet and Tewkesbury in 1471?",o:["Henry VI was restored","The Lancastrian cause was crushed and the Yorkist throne secured","Richard III seized the crown","Henry Tudor won the throne"],a:1,e:"Warwick and the Lancastrian heir were killed and Henry VI murdered, securing <b>Edward IV's second reign</b>."},
+  {q:"How did Edward IV's second reign restore the crown's strength?",o:["By conquering France","By restoring royal authority and rebuilding finances","By abolishing parliament","By executing the entire nobility"],a:1,e:"A stable, solvent reign (crown lands, customs, the Picquigny pension) showed <b>strong kingship still worked</b>."},
+  {q:"Who took the throne as Richard III in 1483?",o:["The Duke of Buckingham","The Earl of Warwick","Richard, Duke of Gloucester","Henry Tudor"],a:2,e:"<b>Richard, Duke of Gloucester</b>, Edward IV's brother; the Princes in the Tower then vanished."},
+  {q:"What proved decisive at Bosworth in 1485?",o:["The size of Richard's army","The betrayal of the Stanleys","French naval support","A surprise winter campaign"],a:1,e:"The <b>Stanleys' treachery</b> turned the battle; Richard III was killed, the last English king to die in battle."},
+  {q:"Whom did Henry VII marry in 1486 to unite Lancaster and York?",o:["Margaret of Anjou","Catherine of Aragon","Elizabeth of York","Margaret Beaufort"],a:2,e:"Marrying <b>Elizabeth of York</b> merged the rival claims into the Tudor rose."},
+  {q:"Which pretender claimed to be the Earl of Warwick and lost at Stoke Field in 1487?",o:["Perkin Warbeck","Lambert Simnel","Edward of Westminster","The Earl of Lincoln"],a:1,e:"<b>Lambert Simnel</b>; Stoke Field is often called the real last battle of the wars."},
+  {q:"Whom did Perkin Warbeck claim to be?",o:["The Earl of Warwick","Richard, the younger Prince in the Tower","Edward V","Henry VI's lost son"],a:1,e:"He posed as <b>Richard, Duke of York</b>, the younger prince, and was backed by Burgundy, France and Scotland."},
+  {q:"What financial instruments did Henry VII use to control the nobility?",o:["Bonds and recognisances","Tonnage and poundage","Scutage","Benevolences alone"],a:0,e:"<b>Bonds and recognisances</b> bound nobles by written penalty, keeping them dependent on royal goodwill."},
+  {q:"What was the Council Learned in the Law?",o:["A new parliament","Henry VII's body for enforcing royal financial rights","A church court","Edward IV's war council"],a:1,e:"Associated with <b>Empson and Dudley</b>, it enforced the king's fiscal rights and was widely hated."},
+  {q:"In a Section A source question, what are you mainly asked to assess?",o:["Whether the source is true","The value of the source for a specific enquiry","Who wrote the best account","The grammar of the source"],a:1,e:"You weigh <b>value for that precise enquiry</b> using content, provenance and your own knowledge; even a biased source has value as evidence of attitudes."},
+  {q:"K.B. McFarlane is best known for arguing that...",o:["The nobility were inherently destabilising","Only an undermighty king need fear overmighty subjects","The wars had no real causes","Henry VII was a tyrant"],a:1,e:"McFarlane rehabilitated the nobility, locating the wars in <b>royal failure</b> rather than noble overmight."},
+  {q:"What is the central argument for Section C, the breadth essay?",o:["Narrate every reign in order","Trace change in royal authority across 1399–1509 and reach a judgement","Focus only on Henry VII","Summarise one source"],a:1,e:"Section C rewards <b>comparison across the whole period</b> and a clear judgement on change and continuity."}
 ];
 
-/* ---------- Quiz logic ---------- */
 let qState={i:0,score:0,answered:false};
 const qBody=document.getElementById('quiz-body');
-
 function renderQuestion(){
-  const item=QUIZ[qState.i];
-  qState.answered=false;
-  const letters=["A","B","C","D"];
-  qBody.innerHTML=`
-    <div class="q-card">
-      <div class="q-num">Question ${qState.i+1} of ${QUIZ.length}</div>
-      <div class="q-text">${item.q}</div>
-      <div class="opts" id="opts"></div>
-      <div class="explain" id="explain"><b>Why:</b> <span id="explain-text"></span></div>
-      <div class="q-foot">
-        <span class="score-pill">Score: ${qState.score} / ${QUIZ.length}</span>
-        <button class="btn primary" id="q-next" disabled>${qState.i===QUIZ.length-1?"See result →":"Next question →"}</button>
-      </div>
-    </div>`;
+  const item=QUIZ[qState.i];qState.answered=false;const L=["A","B","C","D"];
+  qBody.innerHTML='<div class="q-card"><div class="q-num">Question '+(qState.i+1)+' of '+QUIZ.length+'</div><div class="q-text">'+item.q+'</div><div class="opts" id="opts"></div><div class="explain" id="explain"><b>Why:</b> <span id="explain-text"></span></div><div class="q-foot"><span class="score-pill">Score: '+qState.score+' / '+QUIZ.length+'</span><button class="btn primary" id="q-next" disabled>'+(qState.i===QUIZ.length-1?"See result →":"Next question →")+'</button></div></div>';
   const opts=document.getElementById('opts');
   item.o.forEach((text,idx)=>{
-    const b=document.createElement('button');
-    b.className="opt";
-    b.innerHTML=`<span class="key">${letters[idx]}</span><span>${text}</span>`;
-    b.addEventListener('click',()=>choose(idx,b));
-    opts.appendChild(b);
+    const b=document.createElement('button');b.className="opt";
+    b.innerHTML='<span class="key">'+L[idx]+'</span><span>'+text+'</span>';
+    b.addEventListener('click',()=>choose(idx,b));opts.appendChild(b);
   });
   document.getElementById('q-next').addEventListener('click',()=>{
-    if(qState.i===QUIZ.length-1){renderResult();}
-    else{qState.i++;renderQuestion();}
+    if(qState.i===QUIZ.length-1)renderResult();else{qState.i++;renderQuestion();}
   });
 }
-
 function choose(idx,btn){
-  if(qState.answered)return;
-  qState.answered=true;
-  const item=QUIZ[qState.i];
-  const buttons=[...document.querySelectorAll('.opt')];
-  buttons.forEach((b,i)=>{
-    b.disabled=true;
-    if(i===item.a)b.classList.add('correct');
-  });
-  if(idx===item.a){qState.score++;}
-  else{btn.classList.add('wrong');}
-  const ex=document.getElementById('explain');
+  if(qState.answered)return;qState.answered=true;
+  const item=QUIZ[qState.i],buttons=[...document.querySelectorAll('.opt')];
+  buttons.forEach((b,i)=>{b.disabled=true;if(i===item.a)b.classList.add('correct');});
+  if(idx===item.a)qState.score++;else btn.classList.add('wrong');
   document.getElementById('explain-text').innerHTML=item.e;
-  ex.classList.add('show');
-  document.querySelector('.score-pill').textContent=`Score: ${qState.score} / ${QUIZ.length}`;
+  document.getElementById('explain').classList.add('show');
+  document.querySelector('.score-pill').textContent="Score: "+qState.score+" / "+QUIZ.length;
   document.getElementById('q-next').disabled=false;
 }
-
 function renderResult(){
-  const pct=Math.round(qState.score/QUIZ.length*100);
-  let verdict,note;
-  if(pct>=90){verdict="Top of the class.";note="You have the spine of the period cold. Now push into the breadth themes and exam technique for the marks in Section C.";}
-  else if(pct>=70){verdict="Strong work.";note="The framework is solid. Revisit the few you missed on the flashcards, then practise turning facts into an argument.";}
-  else if(pct>=50){verdict="Getting there.";note="The shape is forming. Run the flashcards by category, especially the dates and the concepts, then try again.";}
-  else{verdict="Early days.";note="Start with the cheat sheet and the \u201cone idea\u201d, then work the flashcards a category at a time before retrying.";}
-  // save best
-  let best=parseInt(store.get('lyh_best')||"0",10);
-  if(qState.score>best){best=qState.score;store.set('lyh_best',String(best));}
-  qBody.innerHTML=`
-    <div class="q-card result">
-      <div class="big">${qState.score}/${QUIZ.length}</div>
-      <div class="verdict">${verdict}</div>
-      <p class="note">${note}</p>
-      <div style="color:var(--muted);font-size:.85rem;margin-bottom:18px">Best score on this device: ${best}/${QUIZ.length}</div>
-      <div class="toolbar" style="justify-content:center">
-        <button class="btn primary" id="q-retry">↻ Try again</button>
-        <button class="btn ghost" data-jump="cards">Back to flashcards</button>
-      </div>
-    </div>`;
+  const pct=Math.round(qState.score/QUIZ.length*100);let verdict,note;
+  if(pct>=90){verdict="Top of the class.";note="You have the period cold. Push into the breadth themes and historiography to turn recall into top-band judgement.";}
+  else if(pct>=70){verdict="Strong work.";note="The framework is solid. Revisit the few you missed, then practise weighing factors against each other.";}
+  else if(pct>=50){verdict="Getting there.";note="The shape is forming. Work the flashcards by category, especially Dates and Concepts, then try again.";}
+  else{verdict="Early days.";note="Start with the Overview and the depth topics, then work the flashcards a category at a time before retrying.";}
+  let best=parseInt(store.get('lyh_best')||"0",10);if(qState.score>best){best=qState.score;store.set('lyh_best',String(best));}
+  qBody.innerHTML='<div class="q-card result"><div class="big">'+qState.score+'/'+QUIZ.length+'</div><div class="verdict">'+verdict+'</div><p class="note">'+note+'</p><div style="color:var(--muted);font-size:.85rem;margin-bottom:18px">Best score on this device: '+best+'/'+QUIZ.length+'</div><div class="toolbar" style="justify-content:center"><button class="btn primary" id="q-retry">↻ Try again</button><button class="btn ghost" id="q-tocards">Back to flashcards</button></div></div>';
   document.getElementById('q-retry').addEventListener('click',()=>{qState={i:0,score:0,answered:false};renderQuestion();});
-  qBody.querySelector('[data-jump]').addEventListener('click',()=>showPanel('cards'));
+  document.getElementById('q-tocards').addEventListener('click',()=>showPanel('cards'));
 }
-
 renderQuestion();
 </script>
 </body>
